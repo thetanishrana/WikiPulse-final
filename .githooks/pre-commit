@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blocks obvious secrets before they are committed.
+exec python3 scripts/check_hygiene.py staged

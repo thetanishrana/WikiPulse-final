@@ -1,0 +1,17 @@
+{
+  "day": "2026-11-20",
+  "settings": {
+    "window_minutes": 15,
+    "slide_minutes": 5,
+    "min_unique_users": 3,
+    "min_score": 4.0,
+    "min_std": 1.0
+  },
+  "baselines": "data/baselines_nov",
+  "ignore_revert_edits": false,
+  "sweep_alerts": 210,
+  "spark_alerts": 210,
+  "identical": true,
+  "only_sweep": [],
+  "only_spark": []
+}

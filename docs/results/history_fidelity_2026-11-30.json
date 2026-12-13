@@ -1,0 +1,32 @@
+{
+  "day": "2026-11-30",
+  "languages": {
+    "de": {
+      "difference_percent": 0.73,
+      "history_events": 15393,
+      "live_events": 15281,
+      "within_tolerance": true
+    },
+    "en": {
+      "difference_percent": 0.79,
+      "history_events": 98188,
+      "live_events": 97415,
+      "within_tolerance": true
+    },
+    "es": {
+      "difference_percent": 0.66,
+      "history_events": 11253,
+      "live_events": 11179,
+      "within_tolerance": true
+    },
+    "fr": {
+      "difference_percent": 0.71,
+      "history_events": 21037,
+      "live_events": 20889,
+      "within_tolerance": true
+    }
+  },
+  "tolerance_percent": 5.0,
+  "window_end": "2026-12-01T00:00:00Z",
+  "window_start": "2026-11-30T02:12:00Z"
+}

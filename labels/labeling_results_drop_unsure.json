@@ -1,0 +1,15 @@
+{
+  "n": 70,
+  "agreement": 0.8571428571428571,
+  "kappa": 0.627659574468085,
+  "real": 13,
+  "not_event": 57,
+  "unsure": 0,
+  "judged": 70,
+  "precision": 0.18571428571428572,
+  "ci95": [
+    0.11187194691822096,
+    0.29225797442692864
+  ],
+  "rule": "rows where either labeler said unsure are dropped; a real/not_event conflict counts as not_event"
+}

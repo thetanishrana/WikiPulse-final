@@ -1,0 +1,69 @@
+{
+  "labelers": [
+    "labels_filtered_tanish.csv"
+  ],
+  "days": [
+    "2026-12-08",
+    "2026-12-10"
+  ],
+  "groups": {
+    "all": {
+      "topics": 65,
+      "real": 5,
+      "not_event": 26,
+      "unsure": 34,
+      "judged": 31,
+      "precision": 0.1613,
+      "ci95": [
+        0.0709,
+        0.3263
+      ]
+    },
+    "english": {
+      "topics": 37,
+      "real": 5,
+      "not_event": 23,
+      "unsure": 9,
+      "judged": 28,
+      "precision": 0.1786,
+      "ci95": [
+        0.0788,
+        0.3559
+      ]
+    },
+    "same first window": {
+      "topics": 54,
+      "real": 5,
+      "not_event": 18,
+      "unsure": 31,
+      "judged": 23,
+      "precision": 0.2174,
+      "ci95": [
+        0.0966,
+        0.419
+      ]
+    },
+    "delayed by the filter": {
+      "topics": 11,
+      "real": 0,
+      "not_event": 8,
+      "unsure": 3,
+      "judged": 8,
+      "precision": 0.0,
+      "ci95": [
+        0.0,
+        0.3244
+      ]
+    },
+    "no alert without the filter": {
+      "topics": 0,
+      "real": 0,
+      "not_event": 0,
+      "unsure": 0,
+      "judged": 0,
+      "precision": null,
+      "ci95": null
+    }
+  },
+  "unfiltered_topics_first_alerted_in_period": 335
+}

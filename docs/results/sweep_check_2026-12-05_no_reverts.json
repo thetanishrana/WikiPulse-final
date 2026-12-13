@@ -1,0 +1,17 @@
+{
+  "day": "2026-12-05",
+  "settings": {
+    "window_minutes": 15,
+    "slide_minutes": 5,
+    "min_unique_users": 3,
+    "min_score": 4.0,
+    "min_std": 1.0
+  },
+  "baselines": "none",
+  "ignore_revert_edits": true,
+  "sweep_alerts": 267,
+  "spark_alerts": 267,
+  "identical": true,
+  "only_sweep": [],
+  "only_spark": []
+}

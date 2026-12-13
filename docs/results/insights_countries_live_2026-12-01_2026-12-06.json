@@ -1,0 +1,86 @@
+{
+  "countries": 94,
+  "headline": "United States had the most alerted topics (161 of 459 with a country; 278 of 737 topics have no country).",
+  "other_countries_topics": 114,
+  "share_with_country": 0.6228,
+  "takeaway": "United States had the most alerted topics (161 of 459 with a country, 35%). The top 3 countries together account for 48% of topics with a country. Only 459 of 737 topics (62%) have a country, so this shows attention among resolvable topics only.",
+  "top": [
+    {
+      "country": "United States",
+      "share_of_known": 0.3508,
+      "topics": 161
+    },
+    {
+      "country": "United Kingdom",
+      "share_of_known": 0.0828,
+      "topics": 38
+    },
+    {
+      "country": "Canada",
+      "share_of_known": 0.0436,
+      "topics": 20
+    },
+    {
+      "country": "France",
+      "share_of_known": 0.0414,
+      "topics": 19
+    },
+    {
+      "country": "Spain",
+      "share_of_known": 0.037,
+      "topics": 17
+    },
+    {
+      "country": "India",
+      "share_of_known": 0.0349,
+      "topics": 16
+    },
+    {
+      "country": "Germany",
+      "share_of_known": 0.0327,
+      "topics": 15
+    },
+    {
+      "country": "Japan",
+      "share_of_known": 0.024,
+      "topics": 11
+    },
+    {
+      "country": "Argentina",
+      "share_of_known": 0.0218,
+      "topics": 10
+    },
+    {
+      "country": "Australia",
+      "share_of_known": 0.0218,
+      "topics": 10
+    },
+    {
+      "country": "Brazil",
+      "share_of_known": 0.0153,
+      "topics": 7
+    },
+    {
+      "country": "Italy",
+      "share_of_known": 0.0153,
+      "topics": 7
+    },
+    {
+      "country": "Chile",
+      "share_of_known": 0.0109,
+      "topics": 5
+    },
+    {
+      "country": "Colombia",
+      "share_of_known": 0.0109,
+      "topics": 5
+    },
+    {
+      "country": "Indonesia",
+      "share_of_known": 0.0087,
+      "topics": 4
+    }
+  ],
+  "topics": 737,
+  "topics_with_country": 459
+}

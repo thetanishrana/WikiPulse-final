@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WikiPulse: what the world is editing about, right now</title>
+<meta name="description" content="Breaking events spotted from Wikipedia's live edit stream, in English, Spanish, German and French.">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#feed">Skip to the story list</a>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 17h6l3-8 5 15 4-11 2 4h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1>Wiki<span>Pulse</span></h1>
+        <p class="tagline">What the world is editing about, right now.</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <div class="live" id="live" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="liveText">Connecting…</span></div>
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme"></button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" role="alert" hidden></div>
+
+  <section class="controls" aria-label="Filters">
+    <div class="seg" id="win" role="group" aria-label="Time window"></div>
+    <div class="chips" id="langs" role="group" aria-label="Languages"></div>
+    <label class="switch" title="Seasons, tournaments and lists spike on a schedule, not because something just happened.">
+      <input type="checkbox" id="routine" checked>
+      <span class="track" aria-hidden="true"></span>
+      <span>Hide routine pages <em id="hidden"></em></span>
+    </label>
+    <label class="search">
+      <span class="sr">Search stories</span>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="q" placeholder="Search  ( / )" autocomplete="off" maxlength="80">
+    </label>
+  </section>
+
+  <section aria-labelledby="h-now">
+    <h2 id="h-now">Right now</h2>
+    <div class="hero" id="hero"></div>
+  </section>
+
+  <div class="layout">
+    <section aria-labelledby="h-feed" id="feed" tabindex="-1">
+      <h2 id="h-feed">All stories</h2>
+      <div class="list" id="list"></div>
+    </section>
+    <aside class="detail" id="detail" aria-label="Story details"></aside>
+  </div>
+
+  <footer>
+    <details>
+      <summary>How does WikiPulse decide something is a story?</summary>
+      <p>It watches every edit to English, Spanish, German and French Wikipedia as it happens. When several <em>different</em> people edit the same article within fifteen minutes, far above what is normal for that page, it raises an alert. Alerts about the same thing in different languages are merged into one story, and stories are ranked by how many people are editing, with a boost for each extra language and a fade as they go quiet.</p>
+      <p>A spike is a signal, not a verdict. Follow the links and check the sources. Pages that spike on a schedule (sports seasons, tournaments, lists) are hidden by default; the filter is a title heuristic and can be switched off.</p>
+    </details>
+    <p class="fine">Data: Wikimedia's public edit stream. Editors are never shown or stored by name. NYU CS-GY 6513 Big Data project.</p>
+  </footer>
+</div>
+</body>
+</html>

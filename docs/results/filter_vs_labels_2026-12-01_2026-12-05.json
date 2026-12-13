@@ -1,0 +1,126 @@
+{
+  "dropped_by_filter": 72,
+  "first_windows_reproduced_without_filter": 100,
+  "kept_by_filter": 28,
+  "precision": {
+    "both (agree, else unsure)": {
+      "all": {
+        "ci95": [
+          0.1312,
+          0.3362
+        ],
+        "judged": 60,
+        "not_event": 47,
+        "precision": 0.2167,
+        "real": 13,
+        "topics": 100,
+        "unsure": 40
+      },
+      "dropped": {
+        "ci95": [
+          0.0123,
+          0.1483
+        ],
+        "judged": 45,
+        "not_event": 43,
+        "precision": 0.0444,
+        "real": 2,
+        "topics": 72,
+        "unsure": 27
+      },
+      "kept": {
+        "ci95": [
+          0.4805,
+          0.891
+        ],
+        "judged": 15,
+        "not_event": 4,
+        "precision": 0.7333,
+        "real": 11,
+        "topics": 28,
+        "unsure": 13
+      }
+    },
+    "labels_neha.csv": {
+      "all": {
+        "ci95": [
+          0.1755,
+          0.343
+        ],
+        "judged": 100,
+        "not_event": 75,
+        "precision": 0.25,
+        "real": 25,
+        "topics": 100,
+        "unsure": 0
+      },
+      "dropped": {
+        "ci95": [
+          0.0479,
+          0.1874
+        ],
+        "judged": 72,
+        "not_event": 65,
+        "precision": 0.0972,
+        "real": 7,
+        "topics": 72,
+        "unsure": 0
+      },
+      "kept": {
+        "ci95": [
+          0.4583,
+          0.7929
+        ],
+        "judged": 28,
+        "not_event": 10,
+        "precision": 0.6429,
+        "real": 18,
+        "topics": 28,
+        "unsure": 0
+      }
+    },
+    "labels_partner.csv": {
+      "all": {
+        "ci95": [
+          0.1459,
+          0.3395
+        ],
+        "judged": 70,
+        "not_event": 54,
+        "precision": 0.2286,
+        "real": 16,
+        "topics": 100,
+        "unsure": 30
+      },
+      "dropped": {
+        "ci95": [
+          0.0418,
+          0.2061
+        ],
+        "judged": 52,
+        "not_event": 47,
+        "precision": 0.0962,
+        "real": 5,
+        "topics": 72,
+        "unsure": 20
+      },
+      "kept": {
+        "ci95": [
+          0.3862,
+          0.797
+        ],
+        "judged": 18,
+        "not_event": 7,
+        "precision": 0.6111,
+        "real": 11,
+        "topics": 28,
+        "unsure": 10
+      }
+    }
+  },
+  "sampled_topics": 100,
+  "window": [
+    "2026-12-01",
+    "2026-12-05"
+  ]
+}

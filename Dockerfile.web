@@ -1,0 +1,13 @@
+FROM python:3.11.12-slim
+ENV PIP_ROOT_USER_ACTION=ignore PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+RUN useradd --create-home --uid 1000 app
+WORKDIR /app
+COPY requirements-web.lock .
+RUN pip install --no-cache-dir --require-hashes -r requirements-web.lock
+COPY common/ common/
+COPY dashboard/__init__.py dashboard/data.py dashboard/stories.py dashboard/
+COPY web/ web/
+USER app
+EXPOSE 8000
+# config.yaml is mounted at runtime (see docker-compose.yml).
+CMD ["python", "-m", "web.app", "--host", "0.0.0.0"]

@@ -1,0 +1,50 @@
+{
+  "commands": {
+    "mapreduce": "hadoop jar /opt/homebrew/opt/hadoop/libexec/share/hadoop/tools/lib/hadoop-streaming-3.5.0.jar -D mapreduce.job.reduces=4 -D mapreduce.local.map.tasks.maximum=10 -files batch/mr/mapper.py,batch/mr/reducer.py,batch/history_format.py -input file://$PWD/data/dumps/2026-11.enwiki.2026-11.tsv.bz2 -output file://$PWD/data/bench/mapreduce -mapper 'python mapper.py --langs en --start 2026-11-01 --end 2026-12-01' -reducer 'python reducer.py'",
+    "spark": "python -m batch.history --input data/dumps/2026-11.enwiki.2026-11.tsv.bz2 --output data/bench/spark --lang en --start 2026-11-01 --end 2026-12-01"
+  },
+  "comparison": {
+    "examples": {
+      "differing": [],
+      "only_mr": [],
+      "only_spark": []
+    },
+    "id_mismatches": 0,
+    "mapreduce_rows": 3860506,
+    "only_in_mapreduce": 0,
+    "only_in_spark": 0,
+    "rows_with_different_values": 0,
+    "spark_rows": 3860506
+  },
+  "date": "2026-12-09",
+  "end": "2026-12-01",
+  "hardware": "Apple M5, 24 GB memory, macOS 26.2",
+  "input": "2026-11.enwiki.2026-11.tsv.bz2",
+  "input_mb": 611.033453,
+  "lang": "en",
+  "map_slots": 10,
+  "median_seconds": {
+    "mapreduce": 50.66900850000093,
+    "spark": 52.225100167001074
+  },
+  "note": "Reference measurement: decompressing this file on one thread with bzcat takes 80.6 s, and the file holds 6,983,136 rows of which 3,860,506 are kept. Both jobs finished in about 50 s, so neither is limited by one decompression thread. The two medians are within 3% of each other; the reason was not investigated further, and this run does not show that either programming model is faster in general.",
+  "reducers": 4,
+  "runs_seconds": {
+    "mapreduce": [
+      50.76843625000038,
+      50.66900850000093,
+      48.63996395799768
+    ],
+    "spark": [
+      52.225100167001074,
+      51.78535162499975,
+      52.96203691700066
+    ]
+  },
+  "start": "2026-11-01",
+  "versions": {
+    "hadoop": "Hadoop 3.5.0",
+    "pyspark": "4.3.0",
+    "python": "3.11.15"
+  }
+}

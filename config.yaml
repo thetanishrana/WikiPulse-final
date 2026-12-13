@@ -1,0 +1,145 @@
+# All tunable settings live here, not in code. Secrets come from .env.
+sources:
+  wikipedia:
+    stream_url: https://stream.wikimedia.org/v2/stream/recentchange
+    languages: [en, es, de, fr]   # English plus 2-4 others; tune later
+    namespaces: [0]
+    types: [edit, new]
+
+user_agent:
+  template: "WikiPulse/0.1 (NYU CS-GY 6513 student project; {contact})"
+  contact_env: WIKIPULSE_CONTACT_EMAIL
+
+collector:
+  state_file: data/state/wikipedia_last_event_id.txt   # resume point across restarts
+  connect_timeout_seconds: 10
+  read_timeout_seconds: 60
+  min_backoff_seconds: 1
+  max_backoff_seconds: 60
+  state_every: 500                # save resume ID every N events
+
+archiver:
+  group_id: wikipulse-archiver
+  output_dir: data/events         # Parquet `events/` table (local); GCS/HDFS path on Dataproc
+  batch_size: 20000
+  batch_seconds: 300              # larger = fewer small files
+  compact_after_hours: 6          # merge a day's small files this long after the day ends
+  compact_every_seconds: 3600     # how often the archiver checks
+
+privacy:
+  salt_env: WIKIPULSE_SALT        # SHA-256 salt for hashing usernames
+
+kafka:
+  bootstrap_servers: 127.0.0.1:9092
+  topics:
+    raw_wikipedia: raw.wikipedia
+    events: events.text
+    replay: events.replay          # backtests/demos replay here, not into the live topic
+    alerts: alerts
+
+mongo:
+  uri: mongodb://127.0.0.1:27017
+  database: wikipulse
+  alerts_collection: alerts
+  heartbeat_collection: heartbeat   # one document per run: when the detector last reported in and the newest event time it has processed
+
+detection:
+  window_minutes: 15
+  slide_minutes: 5
+  min_unique_users: 3
+  min_score: 4.0
+  min_std: 1.0
+  ignore_revert_edits: true       # do not count revert-like edits (undo, rollback, vandalism cleanup); see common/reverts.py. On for the live run since 2026-12-08T15:50Z; earlier alerts counted them
+  watermark_minutes: 10           # events later than this are dropped from windows
+  trigger_seconds: 30
+  heartbeat_seconds: 15           # how often the detector records that it is alive and how far it has read
+  max_offsets_per_trigger: 50000  # most events one micro-batch reads (0 = unbounded). Live batches hold about 60; a long outage or a replay would otherwise load the whole backlog at once and run the 1 GB JVM out of memory
+  kafka_api_timeout_seconds: 300  # how long a Kafka read may stall before the task fails (Kafka default: 60)
+  shuffle_partitions: 4           # small data; Spark's default of 200 is wasteful locally
+  baselines_path: data/baselines  # Parquet from batch/; missing -> default baseline for all
+  checkpoint_dir: data/checkpoints
+  default_baseline:               # for topics with no history
+    mean_count: 0.5
+    std_count: 1.0
+
+replay:
+  input_dir: data/events          # Parquet `events/` table: live archive or converted history
+
+baselines:
+  input_dir: data/events          # Parquet `events/` table to learn normal activity from
+  min_events: 5                   # topics with fewer events in the period keep the default baseline
+
+portal:
+  api_url: https://en.wikipedia.org/w/api.php
+  title_template: "Portal:Current events/{year} {month} {day}"
+  lang: en
+  output_dir: data/ground_truth
+  batch_size: 10                  # pages per API request
+  request_delay_seconds: 1.0      # polite pause between requests
+  max_retries: 4
+  maxlag_seconds: 5               # MediaWiki etiquette: back off when the servers are lagging
+  # Links that are not events are dropped (see docs/TASKS.md T1).
+  excluded_namespaces: [file, image, category, wikipedia, wp, help, portal, template, special, talk,
+    user, draft, module, mediawiki, wikt, wiktionary, commons, c, wikinews, n, wikidata, d, mw]
+  excluded_title_patterns:        # dates, years, decades, centuries
+    - '^(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}$'
+    - '^\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)$'
+    - '^(January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$'
+    - '^\d{4}s?$'
+    - '^\d{1,2}(st|nd|rd|th) century$'
+  excluded_titles: [              # countries, which appear as context far more than as events
+    "Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda", "Argentina",
+    "Armenia", "Australia", "Austria", "Azerbaijan", "Bahrain", "Bangladesh", "Barbados",
+    "Belarus", "Belgium", "Belize", "Benin", "Bhutan", "Bolivia", "Bosnia and Herzegovina",
+    "Botswana", "Brazil", "Brunei", "Bulgaria", "Burkina Faso", "Burundi", "Cambodia", "Cameroon",
+    "Canada", "Cape Verde", "Central African Republic", "Chad", "Chile", "China", "Colombia",
+    "Comoros", "Costa Rica", "Croatia", "Cuba", "Cyprus", "Czech Republic", "Czechia",
+    "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica", "Dominican Republic",
+    "East Timor", "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia",
+    "Eswatini", "Ethiopia", "Fiji", "Finland", "France", "Gabon", "Georgia (country)", "Germany",
+    "Ghana", "Greece", "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti",
+    "Honduras", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel",
+    "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kiribati",
+    "Kosovo", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya",
+    "Liechtenstein", "Lithuania", "Luxembourg", "Madagascar", "Malawi", "Malaysia", "Maldives",
+    "Mali", "Malta", "Marshall Islands", "Mauritania", "Mauritius", "Mexico", "Micronesia",
+    "Moldova", "Monaco", "Mongolia", "Montenegro", "Morocco", "Mozambique", "Myanmar", "Namibia",
+    "Nauru", "Nepal", "Netherlands", "New Zealand", "Nicaragua", "Niger", "Nigeria", "North Korea",
+    "North Macedonia", "Norway", "Oman", "Pakistan", "Palau", "Panama", "Papua New Guinea",
+    "Paraguay", "Peru", "Philippines", "Poland", "Portugal", "Qatar", "Republic of the Congo",
+    "Romania", "Russia", "Rwanda", "Saint Kitts and Nevis", "Saint Lucia",
+    "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Saudi Arabia", "Senegal", "Serbia",
+    "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands",
+    "Somalia", "South Africa", "South Korea", "South Sudan", "Spain", "Sri Lanka",
+    "State of Palestine", "Sudan", "Suriname", "Sweden", "Switzerland", "Syria",
+    "São Tomé and Príncipe", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "The Bahamas",
+    "The Gambia", "Togo", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan",
+    "Tuvalu", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States",
+    "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City", "Venezuela", "Vietnam", "Yemen", "Zambia",
+    "Zimbabwe"]
+
+wikidata:
+  enabled: true                   # fill topic_id and country on alerts (best effort; never blocks alerts)
+  wikipedia_api_url: "https://{lang}.wikipedia.org/w/api.php"
+  sparql_url: https://query.wikidata.org/sparql
+  cache_collection: wikidata_cache
+  max_age_days: 30                # re-check found items after this long
+  negative_max_age_days: 1        # re-check pages with no Wikidata item sooner
+  batch_size: 50                  # titles per request
+  batch_delay_seconds: 1.0        # pause between batches
+  timeout_seconds: 15
+  max_retries: 3
+  cooldown_seconds: 60            # after a failed lookup, skip enrichment this long so alerts keep flowing
+  heal_interval_seconds: 120      # how often the alert sink retries earlier windows that still lack a Wikidata ID
+  heal_hours: 24                  # ...looking back this far
+  heal_retry_hours: 6             # a topic healing found no Wikidata item for is not tried again this long (so it cannot starve the others)
+  country_properties: [P17, P27, P495]   # country, citizenship, country of origin; first found wins
+
+web:
+  host: 127.0.0.1                 # inside Docker the compose file uses 0.0.0.0 and publishes the port on loopback only
+  port: 8000
+  run: live                       # the run shown by default; ?run=<name> shows another (a replay or backtest)
+  cache_seconds: 5                # many viewers share one computation per few seconds
+  stale_event_minutes: 10         # the live page warns when the newest edit the detector has processed is older than this
+  stale_detector_seconds: 180     # ...or when the detector has not reported in for this long
+  stale_alert_minutes: 90         # fallback only, for a run with no detector heartbeat: no alert window for this long (with revert edits ignored, quiet gaps of 60+ minutes happen a few times a day, and one reached 180 overnight)

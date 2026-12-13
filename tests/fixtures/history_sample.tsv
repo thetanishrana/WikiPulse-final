@@ -1,0 +1,1000 @@
+enwiki		revision	create	2026-11-30 12:00:05.0	update casualty figures			Alice	Alice					array()	array()														2026_Example_Earthquake	2026_Example_Earthquake	0		0																											1001	1000					600											
+frwiki		revision	create	2026-11-30 12:00:09.0	création			Bernard	Bernard					array()	array()														Tremblement_de_terre_d'exemple	Tremblement_de_terre_d'exemple	0		0																											2002	0					1200											
+enwiki		revision	create	2026-11-30 12:00:12.0				CleanupBot	CleanupBot					array(bot)	array()														List_of_Examples	List_of_Examples	0		0																											1003	1002					-10											
+enwiki		revision	create	2026-11-30 12:01:00.0				Alice	Alice					array()	array()														Talk:Something	Talk:Something	1		0																											1004	1003					100											
+enwiki		page	move	2026-11-30 12:02:00.0																											0																																														
+itwiki		revision	create	2026-11-30 12:03:00.0				Carla	Carla					array()	array()														Terremoto	Terremoto	0		0																											1006	1005					100											
+enwikinews		revision	create	2026-11-30 12:04:00.0				Alice	Alice					array()	array()														Some_news	Some_news	0		0																											1007	1006					100											
+enwiki		revision	create	2026-11-30 12:05:00.0										array()	array()														Hidden_user_edit	Hidden_user_edit	0		0																											1008	1007					100											
+enwiki		revision	create	2026-11-30 12:06:00.0				Alice	Alice					array()	array()														Bad_id	Bad_id	0		0																											abc	1008					100											
+dewiki		revision	create	2026-11-30 12:07:00.0	Rv "vandalism" \ zurück\nzweite Zeile\tTab			192.0.2.1	192.0.2.1					array()	array()														Köln	Köln	0		0																											3004	3003					25											
+enwiki		revision	create	2026-11-30 12:08:00.0					Zed					array()	array()															Fallback_Title	0		0																											1011	1010																
+eswiki		revision	create	2026-11-30 12:09:00.0				Dora	Dora					array()	array()														Terremoto_de_ejemplo	Terremoto_de_ejemplo	0		0																											5012	5011					100											
+enwiki		revision	delete	2026-11-30 12:10:00.0				Alice	Alice					array()	array()														Deleted_thing	Deleted_thing	0		0																											1013	1012					100											
+enwiki		user	create	2026-11-30 12:11:00.0																																																																									
+enwiki	revision	create
+eswiki		revision	create	2026-11-30 23:59:59.0				Dora	Dora					array()	array()														Ultimo_dia	Ultimo_dia	0		0																											5016	5015					100											
+eswiki		revision	create	2026-12-01 00:00:00.0				Dora	Dora					array()	array()														Primer_dia_siguiente	Primer_dia_siguiente	0		0																											5017	5016					100											
+enwiki		revision	create	2026-10-31 23:59:59.0				Alice	Alice					array()	array()														Day_before	Day_before	0		0																											1018	1017					100											
+enwiki		revision	create	2026-11-30 12:00:05.0	update casualty figures			Alice	Alice					array()	array()														2026_Example_Earthquake	2026_Example_Earthquake	0		0																											1001	1000					600											
+enwiki		revision	create	2026-11-30 12:12:00.0				Alice	Alice					array()	array()														Empty_parent	Empty_parent	0		0																											1020						100											
+enwiki		revision	create	2026-12-01 02:06:00.0	fix typo			User13	User13					array()	array()														100%_Wool	100%_Wool	0		0																											100006	0					4851											
+eswiki		revision	create	2026-11-29 18:07:00.0	fix typo			User36	User36					array()	array()														Earthquake_in_X	Earthquake_in_X	14		0																											100008	100007					1622											
+eswiki		revision	create	2026-11-29 18:19:00.0				User36	User36					array()	array()														Tab\Slash	Tab\Slash	0		0																											100013	100012					6974											
+dewiki		revision	create	2026-11-30 10:29:00.0	Undid revision 123 by [[User:X]]			User11	User11						array()														Paris	Paris	0		0																											100017	0					2919											
+itwiki		revision	create	2026-11-29 03:32:00.0	Undid revision 123 by [[User:X]]			User26	User26						array()														O'Brien	O'Brien	0		0																											100025	100024					-729											
+eswiki		revision	create	2026-12-01 01:30:00.0	ünïcode			User19	User19						array()														Earthquake_in_X	Earthquake_in_X	14		0																											100031	100030					5301											
+dewiki		page	create	2026-11-30 11:10:00.0																											0																																														
+dewiki		revision	create	2026-11-29 23:15:00.0	ünïcode			User25	User25					array(bot)	array()														O'Brien	O'Brien	2		0																											100041	100040					243											
+enwiki		revision	create	2026-11-30 11:43:00.0	fix typo			User9	User9						array()														List_of_Y	List_of_Y	0		0																											100050	100049					-1803											
+frwiki		revision	create	2026-11-29 13:34:00.0	ünïcode			User32	User32						array()														List_of_Y	List_of_Y	14		0																											100055	100054					-1116											
+enwiki		revision	create	2026-11-29 15:40:00.0				User28	User28					array(bot)	array()														Paris	Paris	0		0																											100062	0					7842											
+frwiki		page	create	2026-11-29 17:06:00.0																											0																																														
+enwiki		revision	create	2026-11-30 04:40:00.0	ünïcode			User7	User7						array()														O'Brien	O'Brien	0		0																											100066	100065					5634											
+dewiki		user	create	2026-11-29 23:21:00.0																																																																									
+frwiki		revision	create	2026-11-29 16:23:00.0	fix typo			User19	User19						array()														100%_Wool	100%_Wool	0		0																											100074	100073					2278											
+enwikinews		revision	create	2026-11-30 20:14:00.0				User25	User25						array()														Paris	Paris	0		0																											100080	100079					6073											
+enwiki		revision	create	2026-11-30 08:12:00.0	fix typo			User23	User23						array()														A_B_C	A_B_C	0		0																											100081	100080					1716											
+eswiki		revision	create	2026-11-29 15:58:00.0	ünïcode			User24	User24					array(bot)	array()														Election_2026	Election_2026	0		0																											100087	100086					924											
+enwiki		user	create	2026-11-30 14:25:00.0																																																																									
+dewiki		revision	create	2026-11-29 00:09:00.0	fix typo			User39	User39					array()	array()														List_of_Y	List_of_Y	14		0																											100096	100095					3741											
+dewiki		page	create	2026-11-29 16:47:00.0																											0																																														
+frwiki		page	move	2026-11-29 09:32:00.0																											0																																														
+dewiki		revision	create	2026-11-29 01:58:00.0	ünïcode			User26	User26					array()	array()														100%_Wool	100%_Wool	2		0																											100106	0					487											
+itwiki		revision	create	2026-11-29 05:09:00.0				User20	User20					array()	array()														Earthquake_in_X	Earthquake_in_X	2		0																											100109	100108					5905											
+enwiki		revision	create	2026-11-29 03:32:00.0	Undid revision 123 by [[User:X]]			User28	User28					array()	array()														Election_2026	Election_2026	0		0																											100113	100112					6282											
+enwiki		revision	create	2026-11-30 16:15:00.0	Undid revision 123 by [[User:X]]			User28	User28						array()														Paris	Paris	0		0																											100121	100120					4428											
+enwiki		revision	create	2026-11-30 02:13:00.0	fix typo			2001:db8::1	2001:db8::1						array()														List_of_Y	List_of_Y	0		0																											100123	0					248											
+enwiki		revision	create	2026-11-30 05:42:00.0				User25	User25						array()														100%_Wool	100%_Wool	0		0																											100125	100124					3842											
+frwiki		page	move	2026-12-01 01:33:00.0																											0																																														
+enwiki		revision	create	2026-11-29 07:56:00.0	fix typo			User17	User17						array()														List_of_Y	List_of_Y	0		0																											100140	100139					2237											
+eswiki		revision	create	2026-12-01 00:51:00.0	fix typo			User17	User17					array()	array()														Election_2026	Election_2026	0		0																											100149	100148					2268											
+frwiki		revision	create	2026-11-29 14:00:00.0	fix typo			User39	User39					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100151	0					1906											
+enwikinews		page	create	2026-11-29 09:40:00.0																											0																																														
+enwiki		revision	create	2026-11-29 08:22:00.0	ünïcode			User32	User32					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	2		0																											100161	100160					6425											
+eswiki		revision	create	2026-11-29 21:52:00.0	fix typo			User32	User32						array()														Python_(language)	Python_(language)	0		0																											100165	100164					1761											
+enwiki		revision	create	2026-11-30 01:53:00.0	fix typo			User27	User27						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100168	0					4240											
+enwiki		page	move	2026-11-29 05:17:00.0																											0																																														
+enwiki		revision	create	2026-11-30 07:02:00.0	fix typo			User0	User0						array()														List_of_Y	List_of_Y	0		0																											100179	100178					5776											
+enwiki		revision	create	2026-11-29 02:16:00.0	fix typo			User25	User25					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											100183	100182					1814											
+eswiki		revision	create	2026-11-30 04:18:00.0				192.0.2.7	192.0.2.7					array()	array()														100%_Wool	100%_Wool	0		0																											100190	100189					6282											
+enwiki		user	create	2026-11-29 04:40:00.0																																																																									
+eswiki		revision	create	2026-11-29 20:01:00.0				User0	User0					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											100201	100200					6240											
+enwiki		revision	create	2026-11-29 08:15:00.0	fix typo			User31	User31					array()	array()														O'Brien	O'Brien	0		0																											100209	0					2707											
+enwiki		revision	create	2026-11-30 08:41:00.0	fix typo			User0	User0					array()	array()														List_of_Y	List_of_Y	1		0																											100211	0					2403											
+enwiki		revision	create	2026-11-30 14:29:00.0	Undid revision 123 by [[User:X]]			User12	User12					array()	array()														100%_Wool	100%_Wool	0		0																											100219	100218					5748											
+enwiki		page	create	2026-11-30 08:24:00.0																											0																																														
+eswiki		user	create	2026-11-30 11:08:00.0																																																																									
+dewiki		revision	create	2026-11-29 22:23:00.0	fix typo			User0	User0						array()														List_of_Y	List_of_Y	1		0																											100238	100237					4642											
+enwiki		revision	create	2026-11-30 03:53:00.0	Undid revision 123 by [[User:X]]			User7	User7						array()														Python_(language)	Python_(language)	0		0																											100245	100244					2748											
+enwiki		revision	create	2026-11-29 11:59:00.0	fix typo			User6	User6					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100247	100246					2679											
+dewiki		revision	create	2026-11-30 06:49:00.0	ünïcode			User35	User35					array()	array()														Python_(language)	Python_(language)	2		0																											100252	100251					-680											
+enwiki		revision	create	2026-11-29 20:55:00.0	Undid revision 123 by [[User:X]]			User8	User8						array()														100%_Wool	100%_Wool	0		0																											100260	100259					3630											
+dewiki		revision	create	2026-11-30 12:41:00.0	ünïcode			User7	User7					array()	array()														Python_(language)	Python_(language)	0		0																											100265	100264					-769											
+enwiki		revision	create	2026-11-30 14:27:00.0	Undid revision 123 by [[User:X]]			User21	User21						array()														List_of_Y	List_of_Y	2		0																											100274	0					1917											
+enwiki		revision	create	2026-11-30 12:26:00.0	fix typo			User3	User3					array()	array()														A_B_C	A_B_C	1		0																											100278	100277					3900											
+dewiki		revision	create	2026-11-29 12:25:00.0				User8	User8						array()														Earthquake_in_X	Earthquake_in_X	0		0																											100280	100279					5754											
+enwiki		revision	create	2026-11-30 14:15:00.0	fix typo			User6	User6					array()	array()														100%_Wool	100%_Wool	1		0																											100282	0					-1353											
+enwiki		revision	create	2026-11-29 20:45:00.0				192.0.2.7	192.0.2.7					array()	array()														100%_Wool	100%_Wool	0		0																											100286	100285					-163											
+frwiki		revision	create	2026-11-29 12:16:00.0	fix typo			User19	User19					array(bot)	array()														100%_Wool	100%_Wool	1		0																											100291	100290					3183											
+enwiki		revision	create	2026-11-29 00:26:00.0	ünïcode			User31	User31					array(bot)	array()														Paris	Paris	0		0																											100299	0					1732											
+enwiki		revision	create	2026-11-29 22:21:00.0	fix typo			User0	User0					array()	array()														Paris	Paris	0		0																											100305	100304					6271											
+enwiki		revision	create	2026-11-30 06:14:00.0	ünïcode			User6	User6					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											100313	100312					1068											
+enwiki		revision	create	2026-11-29 19:09:00.0	ünïcode			User9	User9					array()	array()														Tab\Slash	Tab\Slash	0		0																											100320	0					-1015											
+enwiki		revision	create	2026-11-30 23:07:00.0	ünïcode			2001:db8::1	2001:db8::1						array()														List_of_Y	List_of_Y	2		0																											100328	100327					-1478											
+enwiki		revision	create	2026-12-01 01:05:00.0				User35	User35						array()														Election_2026	Election_2026	0		0																											100334	100333					3057											
+enwiki		revision	create	2026-11-29 11:34:00.0	ünïcode			User1	User1					array()	array()														O'Brien	O'Brien	0		0																											100335	100334					4631											
+frwiki		revision	create	2026-11-29 08:12:00.0	Undid revision 123 by [[User:X]]			User21	User21						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											100336	0					3185											
+dewiki		revision	create	2026-11-29 00:52:00.0	ünïcode			User24	User24					array()	array()														O'Brien	O'Brien	0		0																											100337	100336					6085											
+enwiki		page	move	2026-11-30 22:49:00.0																											0																																														
+enwiki		revision	create	2026-11-29 16:12:00.0	fix typo			2001:db8::1	2001:db8::1						array()														Election_2026	Election_2026	0		0																											100346	100345					6922											
+dewiki		revision	create	2026-12-01 00:26:00.0				User11	User11					array()	array()														O'Brien	O'Brien	0		0																											100353	0					5551											
+enwiki		revision	create	2026-11-30 11:16:00.0	Undid revision 123 by [[User:X]]			User15	User15					array()	array()														List_of_Y	List_of_Y	0		0																											100358	100357					7474											
+enwiki		revision	create	2026-11-29 16:33:00.0	Undid revision 123 by [[User:X]]			User6	User6						array()														Earthquake_in_X	Earthquake_in_X	0		0																											100360	100359					1786											
+frwiki		revision	create	2026-11-29 03:03:00.0				User23	User23						array()														Election_2026	Election_2026	2		0																											100361	100360					5358											
+enwiki		revision	create	2026-11-30 06:02:00.0				User2	User2					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											100363	100362					1333											
+enwiki		revision	create	2026-11-30 05:39:00.0	ünïcode			User35	User35					array(bot)	array()														O'Brien	O'Brien	1		0																											100369	0					-339											
+enwiki		revision	create	2026-11-29 20:10:00.0	ünïcode			User19	User19						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100378	100377					3117											
+dewiki		page	create	2026-11-30 20:12:00.0																											0																																														
+dewiki		revision	create	2026-11-29 13:07:00.0	ünïcode			User29	User29					array()	array()														A_B_C	A_B_C	0		0																											100386	0					-1154											
+enwiki		revision	create	2026-11-30 23:32:00.0	Undid revision 123 by [[User:X]]			User10	User10					array()	array()														100%_Wool	100%_Wool	0		0																											100388	0					6036											
+enwiki		revision	create	2026-12-01 02:24:00.0	fix typo			User10	User10						array()														Tab\Slash	Tab\Slash	0		0																											100391	100390					1213											
+enwiki		page	create	2026-11-29 12:22:00.0																											0																																														
+enwiki		revision	create	2026-11-29 21:53:00.0	ünïcode			192.0.2.7	192.0.2.7					array()	array()														100%_Wool	100%_Wool	0		0																											100396	100395					3049											
+enwiki		revision	create	2026-11-30 16:28:00.0	ünïcode			User29	User29					array()	array()														O'Brien	O'Brien	0		0																											100403	100402					5508											
+dewiki		user	create	2026-11-29 11:27:00.0																																																																									
+itwiki		revision	create	2026-11-29 01:40:00.0				User5	User5					array()	array()														100%_Wool	100%_Wool	0		0																											100419	100418					4190											
+dewiki		revision	create	2026-11-29 06:08:00.0	Undid revision 123 by [[User:X]]			User14	User14					array()	array()														List_of_Y	List_of_Y	0		0																											100421	100420					2132											
+dewiki		revision	create	2026-11-30 04:16:00.0	fix typo			User39	User39					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											100426	100425					4099											
+enwiki		revision	create	2026-11-30 21:20:00.0				User7	User7						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											100429	0					3894											
+enwiki		revision	create	2026-11-30 23:51:00.0	fix typo			User9	User9						array()														Tab\Slash	Tab\Slash	0		0																											100434	100433					-667											
+enwiki		revision	create	2026-11-29 09:52:00.0	Undid revision 123 by [[User:X]]			User20	User20					array()	array()														Tab\Slash	Tab\Slash	0		0																											100437	100436					1631											
+frwiki		revision	create	2026-11-30 01:08:00.0	Undid revision 123 by [[User:X]]			User3	User3					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											100444	100443					2976											
+frwiki		revision	create	2026-11-30 18:08:00.0	ünïcode			User8	User8					array()	array()														List_of_Y	List_of_Y	0		0																											100453	100452					1990											
+enwiki		page	create	2026-11-29 21:50:00.0																											0																																														
+frwiki		revision	create	2026-11-30 19:41:00.0				User15	User15					array()	array()														O'Brien	O'Brien	0		0																											100456	100455					-1280											
+enwiki		revision	create	2026-11-29 01:58:00.0	fix typo			User9	User9						array()														Paris	Paris	0		0																											100463	100462					7962											
+itwiki		revision	create	2026-11-30 20:03:00.0	ünïcode			User0	User0					array()	array()														100%_Wool	100%_Wool	0		0																											100472	100471					5622											
+enwiki		revision	create	2026-11-29 08:14:00.0	Undid revision 123 by [[User:X]]			User3	User3						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100475	100474					5144											
+itwiki		user	create	2026-11-29 05:16:00.0																																																																									
+frwiki		revision	create	2026-11-30 06:56:00.0	ünïcode			User30	User30					array()	array()														100%_Wool	100%_Wool	1		0																											100483	100482					-1896											
+enwiki		revision	create	2026-11-30 06:25:00.0	Undid revision 123 by [[User:X]]			User9	User9					array()	array()														List_of_Y	List_of_Y	0		0																											100487	0					-253											
+eswiki		revision	create	2026-11-29 01:08:00.0	fix typo			User2	User2					array(bot)	array()														Election_2026	Election_2026	0		0																											100490	100489					3954											
+enwiki		revision	create	2026-11-29 22:24:00.0				User2	User2						array()														Earthquake_in_X	Earthquake_in_X	0		0																											100499	100498					2708											
+enwiki		user	create	2026-11-29 09:20:00.0																																																																									
+enwiki		revision	create	2026-11-30 01:45:00.0				User32	User32						array()														Tab\Slash	Tab\Slash	1		0																											100503	100502					-1493											
+frwiki		revision	create	2026-11-29 11:30:00.0	Undid revision 123 by [[User:X]]			User36	User36					array()	array()														Election_2026	Election_2026	0		0																											100510	100509					-1979											
+enwiki		page	move	2026-11-30 03:31:00.0																											0																																														
+enwiki		revision	create	2026-11-30 18:10:00.0				User31	User31						array()														Paris	Paris	0		0																											100517	0					-675											
+enwiki		revision	create	2026-11-30 12:57:00.0	ünïcode			User23	User23					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											100523	100522					5013											
+itwiki		revision	create	2026-11-29 17:38:00.0	Undid revision 123 by [[User:X]]			User22	User22						array()														Earthquake_in_X	Earthquake_in_X	14		0																											100527	100526					544											
+dewiki		revision	create	2026-11-30 18:14:00.0	fix typo			User32	User32					array()	array()														Paris	Paris	0		0																											100530	100529					532											
+enwiki		revision	create	2026-11-30 05:15:00.0	Undid revision 123 by [[User:X]]			User10	User10					array()	array()														Election_2026	Election_2026	0		0																											100536	100535					473											
+enwiki		revision	create	2026-11-29 03:40:00.0	Undid revision 123 by [[User:X]]			User29	User29					array()	array()														Python_(language)	Python_(language)	0		0																											100541	0					5152											
+itwiki		page	create	2026-11-30 19:47:00.0																											0																																														
+enwikinews		revision	create	2026-11-30 07:42:00.0	Undid revision 123 by [[User:X]]			User14	User14						array()														Tab\Slash	Tab\Slash	0		0																											100556	100555					5436											
+eswiki		revision	create	2026-11-29 13:15:00.0	fix typo			User16	User16						array()														List_of_Y	List_of_Y	0		0																											100561	100560					-1678											
+enwiki		revision	create	2026-11-30 15:58:00.0	fix typo			User10	User10						array()														Paris	Paris	0		0																											100567	100566					-344											
+dewiki		revision	create	2026-11-30 16:21:00.0				User25	User25						array()														List_of_Y	List_of_Y	2		0																											100575	100574					5											
+eswiki		revision	create	2026-12-01 01:40:00.0	ünïcode			User16	User16					array()	array()														Tab\Slash	Tab\Slash	0		0																											100580	100579					4561											
+enwiki		revision	create	2026-11-29 02:51:00.0	Undid revision 123 by [[User:X]]			User14	User14						array()														100%_Wool	100%_Wool	0		0																											100588	100587					4771											
+enwiki		revision	create	2026-11-30 11:50:00.0	fix typo			User27	User27						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100597	100596					2607											
+eswiki		revision	create	2026-11-30 13:39:00.0	fix typo			User19	User19						array()														List_of_Y	List_of_Y	0		0																											100602	0					7250											
+enwiki		revision	create	2026-11-29 21:00:00.0	ünïcode			User38	User38					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100611	100610					1827											
+frwiki		revision	create	2026-11-29 12:50:00.0	ünïcode			User5	User5					array()	array()														Tab\Slash	Tab\Slash	2		0																											100617	100616					2866											
+enwiki		revision	create	2026-11-30 21:56:00.0	ünïcode			User8	User8						array()														Paris	Paris	1		0																											100621	100620					-1043											
+itwiki		revision	create	2026-11-29 15:10:00.0	ünïcode			User29	User29					array(bot)	array()														A_B_C	A_B_C	14		0																											100624	100623					2863											
+eswiki		revision	create	2026-11-29 05:40:00.0	ünïcode			User2	User2					array(bot)	array()														Tab\Slash	Tab\Slash	0		0																											100630	100629					-461											
+eswiki		revision	create	2026-11-29 01:13:00.0	Undid revision 123 by [[User:X]]			User23	User23					array()	array()														Election_2026	Election_2026	0		0																											100638	100637					6610											
+enwiki		revision	create	2026-11-30 17:03:00.0	fix typo			User25	User25						array()														O'Brien	O'Brien	0		0																											100645	100644					2451											
+enwiki		revision	create	2026-11-30 06:20:00.0	ünïcode			User2	User2					array()	array()														Election_2026	Election_2026	0		0																											100653	100652					4652											
+frwiki		user	create	2026-11-29 06:52:00.0																																																																									
+eswiki		revision	create	2026-11-30 19:09:00.0				User13	User13					array()	array()														Election_2026	Election_2026	0		0																											100659	100658					5501											
+enwiki		revision	create	2026-11-30 03:58:00.0	ünïcode			User19	User19					array()	array()														List_of_Y	List_of_Y	2		0																											100662	100661					2948											
+enwiki		revision	create	2026-11-30 18:41:00.0	ünïcode			User2	User2						array()														100%_Wool	100%_Wool	0		0																											100663	100662					4898											
+eswiki		page	create	2026-11-30 19:37:00.0																											0																																														
+enwiki		revision	create	2026-11-29 02:41:00.0	fix typo			User0	User0					array()	array()														Python_(language)	Python_(language)	0		0																											100673	100672					-7											
+dewiki		user	create	2026-11-29 08:46:00.0																																																																									
+enwiki		revision	create	2026-11-30 23:45:00.0				User18	User18						array()														Election_2026	Election_2026	2		0																											100678	100677					5546											
+enwiki		page	move	2026-11-29 20:43:00.0																											0																																														
+itwiki		revision	create	2026-12-01 01:36:00.0	ünïcode			User9	User9						array()														List_of_Y	List_of_Y	0		0																											100684	100683					687											
+enwiki		revision	create	2026-11-30 08:50:00.0	fix typo			User39	User39					array()	array()														Earthquake_in_X	Earthquake_in_X	14		0																											100691	100690					7925											
+frwiki		revision	create	2026-11-29 12:24:00.0	Undid revision 123 by [[User:X]]			User28	User28						array()														Paris	Paris	0		0																											100696	100695					3267											
+frwiki		revision	create	2026-11-29 09:53:00.0	ünïcode			User31	User31						array()														100%_Wool	100%_Wool	0		0																											100703	100702					6847											
+eswiki		revision	create	2026-12-01 01:29:00.0	Undid revision 123 by [[User:X]]			User37	User37					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100707	100706					5532											
+frwiki		revision	create	2026-11-30 16:20:00.0	Undid revision 123 by [[User:X]]			User12	User12						array()														Paris	Paris	0		0																											100709	100708					2748											
+dewiki		revision	create	2026-11-29 07:02:00.0				User23	User23						array()														Election_2026	Election_2026	1		0																											100716	100715					558											
+frwiki		revision	create	2026-11-29 03:02:00.0				User13	User13						array()														Tab\Slash	Tab\Slash	0		0																											100722	100721					2584											
+enwiki		revision	create	2026-12-01 00:11:00.0	ünïcode			User2	User2					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	2		0																											100730	100729					5508											
+enwiki		revision	create	2026-11-30 03:45:00.0	fix typo			2001:db8::1	2001:db8::1						array()														Paris	Paris	0		0																											100732	100731					6298											
+enwiki		revision	create	2026-11-30 07:46:00.0	ünïcode			User3	User3						array()														A_B_C	A_B_C	2		0																											100740	100739					-1230											
+enwiki		user	create	2026-11-30 00:12:00.0																																																																									
+enwiki		revision	create	2026-11-29 15:20:00.0	ünïcode			User24	User24					array()	array()														O'Brien	O'Brien	0		0																											100749	100748					345											
+enwiki		revision	create	2026-11-29 07:04:00.0				User28	User28					array()	array()														List_of_Y	List_of_Y	0		0																											100753	100752					4309											
+enwiki		revision	create	2026-11-30 07:30:00.0	ünïcode			User3	User3					array()	array()														Paris	Paris	0		0																											100761	100760					7066											
+enwiki		revision	create	2026-12-01 02:53:00.0				User16	User16						array()														List_of_Y	List_of_Y	1		0																											100764	0					5474											
+enwiki		revision	create	2026-11-29 20:57:00.0	Undid revision 123 by [[User:X]]			User7	User7						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100767	100766					3968											
+enwiki		revision	create	2026-11-29 12:18:00.0	Undid revision 123 by [[User:X]]			User9	User9					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100771	100770					6319											
+dewiki		user	create	2026-11-29 16:18:00.0																																																																									
+enwiki		revision	create	2026-11-29 08:36:00.0	Undid revision 123 by [[User:X]]			User11	User11						array()														Paris	Paris	0		0																											100781	100780					-568											
+enwiki		revision	create	2026-11-29 18:19:00.0	Undid revision 123 by [[User:X]]			User26	User26						array()														100%_Wool	100%_Wool	0		0																											100784	100783					3695											
+enwiki		user	create	2026-11-30 15:08:00.0																																																																									
+frwiki		revision	create	2026-11-30 01:10:00.0				User22	User22					array()	array()														Earthquake_in_X	Earthquake_in_X	2		0																											100796	100795					6448											
+itwiki		revision	create	2026-11-30 22:55:00.0				User6	User6					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											100802	100801					-1580											
+enwiki		revision	create	2026-11-29 19:11:00.0				User1	User1						array()														Earthquake_in_X	Earthquake_in_X	0		0																											100806	100805					1196											
+eswiki		revision	create	2026-11-30 03:22:00.0				User7	User7						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											100814	100813					6204											
+enwiki		user	create	2026-11-29 17:37:00.0																																																																									
+enwiki		revision	create	2026-11-30 23:25:00.0	ünïcode			User26	User26					array()	array()														Python_(language)	Python_(language)	14		0																											100819	100818					6611											
+eswiki		revision	create	2026-11-30 12:15:00.0	fix typo			User20	User20						array()														Tab\Slash	Tab\Slash	0		0																											100820	100819					-1123											
+enwiki		revision	create	2026-12-01 00:33:00.0	fix typo			User12	User12					array(bot)	array()														Python_(language)	Python_(language)	2		0																											100826	100825					1694											
+enwiki		revision	create	2026-11-30 20:02:00.0				User17	User17					array(bot)	array()														Tab\Slash	Tab\Slash	14		0																											100833	100832					6884											
+enwiki		revision	create	2026-11-29 13:15:00.0				2001:db8::1	2001:db8::1						array()														A_B_C	A_B_C	0		0																											100835	0					7736											
+enwiki		revision	create	2026-11-29 14:07:00.0	ünïcode			User18	User18						array()														Tab\Slash	Tab\Slash	0		0																											100843	100842					-561											
+frwiki		revision	create	2026-11-29 17:45:00.0	fix typo			User30	User30					array()	array()														O'Brien	O'Brien	0		0																											100847	0					3466											
+enwiki		revision	create	2026-11-30 00:59:00.0				User31	User31						array()														A_B_C	A_B_C	0		0																											100856	100855					1541											
+eswiki		revision	create	2026-11-29 19:55:00.0	fix typo			User28	User28					array(bot)	array()														Python_(language)	Python_(language)	0		0																											100857	100856					-211											
+frwiki		revision	create	2026-11-30 04:43:00.0				User6	User6						array()														100%_Wool	100%_Wool	1		0																											100860	100859					85											
+frwiki		revision	create	2026-11-29 15:25:00.0	Undid revision 123 by [[User:X]]			User39	User39						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											100861	0					5410											
+eswiki		revision	create	2026-11-30 16:35:00.0	fix typo			User24	User24						array()														O'Brien	O'Brien	1		0																											100867	100866					6796											
+enwiki		revision	create	2026-11-29 02:52:00.0				User15	User15					array()	array()														Tab\Slash	Tab\Slash	0		0																											100874	100873					4986											
+enwiki		revision	create	2026-11-30 09:58:00.0	ünïcode			User33	User33						array()														Python_(language)	Python_(language)	2		0																											100875	100874					5046											
+frwiki		page	create	2026-11-30 14:00:00.0																											0																																														
+enwiki		revision	create	2026-11-30 20:35:00.0				User31	User31						array()														Python_(language)	Python_(language)	0		0																											100883	100882					7624											
+enwiki		revision	create	2026-11-30 02:52:00.0	Undid revision 123 by [[User:X]]			User21	User21					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											100886	100885					4895											
+enwiki		revision	create	2026-12-01 02:38:00.0	Undid revision 123 by [[User:X]]			User26	User26					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											100895	100894					3025											
+dewiki		revision	create	2026-11-29 21:01:00.0	ünïcode			User17	User17					array()	array()														Tab\Slash	Tab\Slash	2		0																											100902	100901					354											
+dewiki		user	create	2026-12-01 02:31:00.0																																																																									
+frwiki		revision	create	2026-11-29 20:00:00.0				User22	User22					array()	array()														Paris	Paris	0		0																											100911	100910					2368											
+dewiki		revision	create	2026-11-30 00:03:00.0				User28	User28					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											100917	100916					2085											
+dewiki		revision	create	2026-11-29 10:00:00.0	ünïcode			User16	User16					array()	array()														Tab\Slash	Tab\Slash	1		0																											100920	100919					-894											
+enwiki		revision	create	2026-12-01 00:05:00.0	Undid revision 123 by [[User:X]]			User11	User11						array()														Python_(language)	Python_(language)	0		0																											100924	100923					2762											
+enwiki		revision	create	2026-11-30 10:25:00.0	Undid revision 123 by [[User:X]]			User35	User35						array()														A_B_C	A_B_C	0		0																											100926	100925					5651											
+enwiki		revision	create	2026-11-30 21:01:00.0	ünïcode			User5	User5						array()														List_of_Y	List_of_Y	0		0																											100930	100929					93											
+eswiki		revision	create	2026-11-30 06:46:00.0	fix typo			User19	User19						array()														Paris	Paris	1		0																											100934	100933					1723											
+dewiki		revision	create	2026-11-30 18:23:00.0	ünïcode			User8	User8						array()														Paris	Paris	0		0																											100939	100938					-502											
+enwiki		revision	create	2026-11-29 09:00:00.0	Undid revision 123 by [[User:X]]			User20	User20					array()	array()														Paris	Paris	0		0																											100940	100939					-215											
+enwiki		revision	create	2026-11-29 02:45:00.0	Undid revision 123 by [[User:X]]			User18	User18					array()	array()														Python_(language)	Python_(language)	0		0																											100949	100948					5609											
+eswiki		page	move	2026-11-30 13:01:00.0																											0																																														
+enwiki		revision	create	2026-11-30 11:57:00.0				User38	User38						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100956	100955					-1338											
+frwiki		revision	create	2026-11-30 04:24:00.0	ünïcode			User36	User36						array()														List_of_Y	List_of_Y	0		0																											100959	100958					6532											
+frwiki		revision	create	2026-11-29 20:18:00.0	Undid revision 123 by [[User:X]]			User15	User15					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											100965	0					3219											
+enwiki		revision	create	2026-11-30 23:39:00.0				User27	User27						array()														A_B_C	A_B_C	1		0																											100967	100966					6242											
+eswiki		revision	create	2026-11-29 15:48:00.0	fix typo			User16	User16						array()														100%_Wool	100%_Wool	0		0																											100971	100970					1866											
+enwiki		revision	create	2026-11-30 13:05:00.0	fix typo			User30	User30						array()														O'Brien	O'Brien	0		0																											100972	100971					-1904											
+enwiki		revision	create	2026-11-29 22:09:00.0	ünïcode			User35	User35					array()	array()														Election_2026	Election_2026	0		0																											100978	100977					772											
+enwiki		revision	create	2026-12-01 01:13:00.0	ünïcode			User19	User19					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											100985	0					3061											
+enwiki		revision	create	2026-11-30 14:36:00.0	Undid revision 123 by [[User:X]]			User0	User0					array()	array()														Earthquake_in_X	Earthquake_in_X	1		0																											100987	100986					5954											
+frwiki		user	create	2026-11-30 13:31:00.0																																																																									
+itwiki		page	move	2026-11-29 20:18:00.0																											0																																														
+enwiki		page	move	2026-11-29 00:49:00.0																											0																																														
+enwiki		revision	create	2026-11-29 03:50:00.0	fix typo			User24	User24						array()														A_B_C	A_B_C	0		0																											101008	101007					3836											
+eswiki		user	create	2026-12-01 00:36:00.0																																																																									
+enwiki		revision	create	2026-11-29 15:27:00.0	fix typo			User37	User37					array()	array()														Tab\Slash	Tab\Slash	0		0																											101021	0					1727											
+dewiki		revision	create	2026-11-30 02:02:00.0	fix typo			User0	User0						array()														A_B_C	A_B_C	0		0																											101029	101028					6376											
+enwiki		page	create	2026-11-29 16:45:00.0																											0																																														
+enwiki		page	move	2026-11-29 23:10:00.0																											0																																														
+dewiki		revision	create	2026-11-30 02:34:00.0				192.0.2.7	192.0.2.7					array()	array()														100%_Wool	100%_Wool	0		0																											101048	101047					7979											
+enwiki		revision	create	2026-11-30 18:36:00.0	fix typo			User19	User19					array()	array()														List_of_Y	List_of_Y	0		0																											101054	101053					-1544											
+frwiki		revision	create	2026-11-29 21:37:00.0				User33	User33						array()														A_B_C	A_B_C	0		0																											101062	101061					4493											
+enwiki		revision	create	2026-11-29 17:47:00.0	fix typo			User33	User33						array()														Paris	Paris	0		0																											101066	101065					1719											
+frwiki		revision	create	2026-11-29 23:32:00.0				User4	User4					array(bot)	array()														Python_(language)	Python_(language)	1		0																											101075	0					6243											
+enwiki		user	create	2026-11-30 17:10:00.0																																																																									
+dewiki		revision	create	2026-11-29 11:49:00.0	Undid revision 123 by [[User:X]]			User2	User2						array()														A_B_C	A_B_C	0		0																											101092	101091					1491											
+enwiki		revision	create	2026-11-30 02:39:00.0	Undid revision 123 by [[User:X]]			User10	User10					array()	array()														A_B_C	A_B_C	0		0																											101094	101093					3593											
+enwiki		revision	create	2026-12-01 02:22:00.0	Undid revision 123 by [[User:X]]			User38	User38						array()														A_B_C	A_B_C	0		0																											101096	0					1972											
+enwiki		revision	create	2026-11-29 18:28:00.0	fix typo			User16	User16						array()														Election_2026	Election_2026	0		0																											101100	101099					2751											
+dewiki		revision	create	2026-12-01 00:31:00.0	ünïcode			User2	User2						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101105	101104					7829											
+frwiki		revision	create	2026-11-30 12:14:00.0	fix typo			User21	User21					array()	array()														A_B_C	A_B_C	2		0																											101108	101107					145											
+enwiki		revision	create	2026-11-30 10:36:00.0	ünïcode			User37	User37					array()	array()														A_B_C	A_B_C	1		0																											101111	101110					-1664											
+dewiki		revision	create	2026-11-29 08:24:00.0				User36	User36					array()	array()														A_B_C	A_B_C	14		0																											101112	101111					278											
+enwiki		revision	create	2026-11-29 11:50:00.0	fix typo			User4	User4						array()														List_of_Y	List_of_Y	0		0																											101116	101115					3595											
+eswiki		revision	create	2026-11-30 10:03:00.0	fix typo			User32	User32						array()														O'Brien	O'Brien	0		0																											101122	101121					1847											
+enwikinews		revision	create	2026-11-30 12:28:00.0	Undid revision 123 by [[User:X]]			User37	User37						array()														List_of_Y	List_of_Y	0		0																											101125	0					3054											
+enwiki		revision	create	2026-11-29 18:11:00.0	Undid revision 123 by [[User:X]]			User27	User27					array()	array()														A_B_C	A_B_C	0		0																											101127	101126					3230											
+enwiki		revision	create	2026-11-29 20:17:00.0	fix typo			User28	User28					array()	array()														Python_(language)	Python_(language)	0		0																											101132	101131					2630											
+itwiki		revision	create	2026-12-01 02:21:00.0				User17	User17						array()														Paris	Paris	2		0																											101136	101135					-1755											
+eswiki		revision	create	2026-11-29 20:31:00.0	ünïcode			User3	User3						array()														List_of_Y	List_of_Y	0		0																											101140	101139					-572											
+frwiki		revision	create	2026-11-30 00:01:00.0				User3	User3					array()	array()														A_B_C	A_B_C	0		0																											101147	101146					3393											
+enwiki		revision	create	2026-11-29 16:49:00.0	Undid revision 123 by [[User:X]]			User22	User22					array()	array()														Python_(language)	Python_(language)	2		0																											101148	101147					7093											
+enwikinews		revision	create	2026-11-30 22:30:00.0	fix typo			User29	User29						array()														100%_Wool	100%_Wool	2		0																											101152	101151					6574											
+enwiki		page	create	2026-11-30 03:41:00.0																											0																																														
+enwiki		revision	create	2026-11-29 00:39:00.0	fix typo			User35	User35						array()														Paris	Paris	0		0																											101161	101160					7929											
+eswiki		revision	create	2026-11-29 16:01:00.0	fix typo			User13	User13						array()														O'Brien	O'Brien	0		0																											101164	101163					4373											
+enwiki		revision	create	2026-11-29 03:42:00.0	ünïcode			User22	User22						array()														Python_(language)	Python_(language)	0		0																											101170	101169					4160											
+enwiki		page	move	2026-11-29 08:45:00.0																											0																																														
+dewiki		revision	create	2026-11-30 20:17:00.0	Undid revision 123 by [[User:X]]			User10	User10					array()	array()														Tab\Slash	Tab\Slash	1		0																											101178	101177					2379											
+enwiki		user	create	2026-11-29 15:55:00.0																																																																									
+itwiki		revision	create	2026-12-01 00:54:00.0				User11	User11					array()	array()														O'Brien	O'Brien	0		0																											101189	101188					2875											
+dewiki		revision	create	2026-11-29 04:58:00.0	Undid revision 123 by [[User:X]]			User10	User10						array()														Election_2026	Election_2026	1		0																											101192	101191					-522											
+eswiki		revision	create	2026-11-29 18:15:00.0				User8	User8						array()														Earthquake_in_X	Earthquake_in_X	2		0																											101199	101198					7418											
+dewiki		page	create	2026-11-30 02:56:00.0																											0																																														
+eswiki		revision	create	2026-11-29 07:43:00.0	Undid revision 123 by [[User:X]]			User7	User7					array()	array()														100%_Wool	100%_Wool	2		0																											101209	101208					6130											
+enwiki		revision	create	2026-11-29 23:04:00.0	ünïcode			User4	User4					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101213	101212					-1216											
+eswiki		revision	create	2026-11-30 00:20:00.0	ünïcode			User35	User35						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101222	101221					2400											
+dewiki		revision	create	2026-11-30 04:24:00.0	fix typo			User15	User15						array()														Earthquake_in_X	Earthquake_in_X	14		0																											101228	101227					2172											
+dewiki		revision	create	2026-12-01 02:03:00.0				2001:db8::1	2001:db8::1						array()														A_B_C	A_B_C	1		0																											101232	101231					3171											
+enwiki		revision	create	2026-11-30 16:21:00.0	Undid revision 123 by [[User:X]]			User22	User22						array()														Python_(language)	Python_(language)	0		0																											101240	101239					6622											
+dewiki		revision	create	2026-11-29 19:48:00.0				User33	User33					array()	array()														A_B_C	A_B_C	14		0																											101242	101241					1624											
+enwiki		revision	create	2026-11-29 16:10:00.0	ünïcode			User29	User29						array()														List_of_Y	List_of_Y	0		0																											101251	101250					-1292											
+enwiki		revision	create	2026-11-30 03:26:00.0	Undid revision 123 by [[User:X]]			User22	User22					array()	array()														A_B_C	A_B_C	2		0																											101257	101256					5418											
+dewiki		revision	create	2026-11-30 22:07:00.0	ünïcode			User33	User33						array()														List_of_Y	List_of_Y	0		0																											101264	0					138											
+enwiki		revision	create	2026-11-30 16:21:00.0	fix typo			User0	User0					array(bot)	array()														Paris	Paris	14		0																											101273	101272					7676											
+dewiki		revision	create	2026-11-30 10:16:00.0	Undid revision 123 by [[User:X]]			User5	User5					array(bot)	array()														O'Brien	O'Brien	0		0																											101278	0					2758											
+enwiki		revision	create	2026-11-30 11:02:00.0	ünïcode			2001:db8::1	2001:db8::1					array()	array()														Python_(language)	Python_(language)	14		0																											101279	101278					3772											
+eswiki		revision	create	2026-11-29 22:37:00.0	ünïcode			User5	User5						array()														Election_2026	Election_2026	1		0																											101282	101281					6614											
+dewiki		user	create	2026-11-30 14:44:00.0																																																																									
+frwiki		revision	create	2026-11-29 14:25:00.0	Undid revision 123 by [[User:X]]			User14	User14						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101291	101290					-1336											
+frwiki		revision	create	2026-11-29 02:14:00.0				User31	User31						array()														Election_2026	Election_2026	0		0																											101298	101297					1532											
+dewiki		revision	create	2026-11-30 01:35:00.0	Undid revision 123 by [[User:X]]			User26	User26						array()														List_of_Y	List_of_Y	0		0																											101302	101301					384											
+enwiki		revision	create	2026-11-29 05:34:00.0	ünïcode			User16	User16					array(bot)	array()														Python_(language)	Python_(language)	0		0																											101306	101305					6371											
+frwiki		revision	create	2026-11-29 12:51:00.0	ünïcode			User8	User8						array()														Paris	Paris	0		0																											101307	101306					4124											
+frwiki		revision	create	2026-11-30 06:29:00.0				User0	User0						array()														A_B_C	A_B_C	2		0																											101310	0					7255											
+frwiki		revision	create	2026-11-30 09:12:00.0	ünïcode			User28	User28					array()	array()														Python_(language)	Python_(language)	0		0																											101315	101314					-1055											
+itwiki		page	create	2026-11-29 19:31:00.0																											0																																														
+enwiki		revision	create	2026-11-30 06:34:00.0				User33	User33					array()	array()														Paris	Paris	0		0																											101325	101324					1303											
+dewiki		revision	create	2026-11-30 22:57:00.0	fix typo			User8	User8						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101332	101331					5312											
+frwiki		revision	create	2026-11-29 09:58:00.0	fix typo			User14	User14						array()														List_of_Y	List_of_Y	0		0																											101338	101337					3367											
+enwiki		revision	create	2026-11-29 06:29:00.0				User7	User7					array()	array()														Python_(language)	Python_(language)	0		0																											101343	101342					0											
+enwiki		revision	create	2026-11-29 15:56:00.0	fix typo			User19	User19					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											101348	101347					-552											
+frwiki		revision	create	2026-11-29 18:59:00.0	fix typo			User22	User22					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											101356	101355					2915											
+enwiki		revision	create	2026-11-30 07:21:00.0	fix typo			User4	User4					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											101362	101361					7036											
+dewiki		revision	create	2026-11-29 01:32:00.0	fix typo			User26	User26						array()														List_of_Y	List_of_Y	14		0																											101369	101368					-751											
+dewiki		revision	create	2026-11-29 10:00:00.0	ünïcode			User6	User6					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101375	101374					-82											
+frwiki		revision	create	2026-11-29 10:29:00.0	fix typo			User16	User16						array()														100%_Wool	100%_Wool	0		0																											101380	101379					2644											
+enwiki		revision	create	2026-11-29 03:00:00.0	Undid revision 123 by [[User:X]]			User13	User13					array()	array()														Tab\Slash	Tab\Slash	0		0																											101383	0					806											
+enwiki		revision	create	2026-11-29 09:36:00.0	fix typo			User14	User14					array()	array()														Paris	Paris	0		0																											101384	101383					6404											
+eswiki		revision	create	2026-11-29 01:13:00.0				User21	User21					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101386	101385					5565											
+itwiki		revision	create	2026-12-01 00:09:00.0	fix typo			User9	User9					array()	array()														List_of_Y	List_of_Y	0		0																											101392	101391					1338											
+enwiki		revision	create	2026-11-29 00:50:00.0	Undid revision 123 by [[User:X]]			User4	User4					array()	array()														A_B_C	A_B_C	14		0																											101398	101397					1261											
+dewiki		user	create	2026-11-30 18:10:00.0																																																																									
+eswiki		user	create	2026-11-30 01:47:00.0																																																																									
+eswiki		revision	create	2026-11-30 23:37:00.0	ünïcode			User14	User14					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101416	101415					5502											
+enwiki		revision	create	2026-11-30 20:43:00.0	Undid revision 123 by [[User:X]]			User5	User5						array()														Python_(language)	Python_(language)	0		0																											101417	101416					3563											
+dewiki		revision	create	2026-11-29 03:56:00.0	Undid revision 123 by [[User:X]]			User29	User29					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101418	101417					1500											
+eswiki		revision	create	2026-12-01 01:11:00.0	fix typo			User34	User34						array()														Python_(language)	Python_(language)	0		0																											101425	0					-1320											
+frwiki		revision	create	2026-11-29 11:10:00.0	fix typo			User19	User19					array()	array()														Python_(language)	Python_(language)	1		0																											101432	101431					6302											
+dewiki		revision	create	2026-11-29 05:06:00.0	fix typo			User22	User22						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101439	101438					6419											
+enwiki		revision	create	2026-11-29 16:39:00.0	ünïcode			User19	User19						array()														A_B_C	A_B_C	0		0																											101444	101443					-1023											
+eswiki		revision	create	2026-11-29 01:56:00.0				User28	User28						array()														Python_(language)	Python_(language)	0		0																											101450	101449					495											
+frwiki		revision	create	2026-11-29 08:09:00.0	Undid revision 123 by [[User:X]]			User11	User11					array()	array()														Python_(language)	Python_(language)	14		0																											101456	101455					2601											
+eswiki		page	move	2026-11-30 20:05:00.0																											0																																														
+enwiki		revision	create	2026-11-30 22:57:00.0				User3	User3					array()	array()														O'Brien	O'Brien	2		0																											101473	101472					291											
+frwiki		revision	create	2026-11-29 21:19:00.0	Undid revision 123 by [[User:X]]			User23	User23					array()	array()														Python_(language)	Python_(language)	0		0																											101476	101475					5778											
+dewiki		revision	create	2026-11-30 11:25:00.0	Undid revision 123 by [[User:X]]			User39	User39					array()	array()														Paris	Paris	1		0																											101484	101483					4688											
+dewiki		revision	create	2026-11-30 21:35:00.0				User25	User25						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101485	101484					4480											
+frwiki		revision	create	2026-11-29 01:34:00.0	ünïcode			User23	User23					array()	array()														Tab\Slash	Tab\Slash	0		0																											101490	101489					-856											
+eswiki		revision	create	2026-11-29 20:11:00.0	ünïcode			User25	User25						array()														Election_2026	Election_2026	0		0																											101492	101491					3599											
+frwiki		revision	create	2026-11-30 05:45:00.0				User18	User18						array()														Python_(language)	Python_(language)	0		0																											101500	101499					-920											
+frwiki		page	move	2026-11-29 18:27:00.0																											0																																														
+enwiki		revision	create	2026-11-29 16:07:00.0				User18	User18						array()														Python_(language)	Python_(language)	0		0																											101512	101511					4296											
+enwiki		revision	create	2026-12-01 02:36:00.0				User4	User4					array()	array()														100%_Wool	100%_Wool	0		0																											101521	101520					3327											
+dewiki		revision	create	2026-11-29 14:17:00.0	ünïcode			User2	User2					array()	array()														Tab\Slash	Tab\Slash	0		0																											101529	101528					5660											
+enwiki		revision	create	2026-11-30 10:33:00.0	fix typo			User18	User18					array()	array()														Paris	Paris	14		0																											101533	101532					-1501											
+itwiki		revision	create	2026-12-01 02:17:00.0	ünïcode			User25	User25					array(bot)	array()														Election_2026	Election_2026	0		0																											101534	101533					7646											
+enwiki		revision	create	2026-11-29 11:34:00.0	fix typo			User36	User36					array(bot)	array()														O'Brien	O'Brien	0		0																											101538	101537					5449											
+enwiki		revision	create	2026-11-29 12:10:00.0	Undid revision 123 by [[User:X]]			User1	User1					array(bot)	array()														100%_Wool	100%_Wool	1		0																											101544	101543					1223											
+itwiki		revision	create	2026-11-30 23:50:00.0	Undid revision 123 by [[User:X]]			User4	User4						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101548	101547					-1787											
+itwiki		revision	create	2026-11-30 11:19:00.0	Undid revision 123 by [[User:X]]			User26	User26					array()	array()														A_B_C	A_B_C	0		0																											101551	101550					5455											
+enwiki		revision	create	2026-11-30 15:31:00.0	fix typo			User8	User8						array()														O'Brien	O'Brien	0		0																											101553	101552					2116											
+frwiki		revision	create	2026-11-29 06:45:00.0	fix typo			User10	User10					array()	array()														Python_(language)	Python_(language)	0		0																											101559	0					-1790											
+enwiki		revision	create	2026-11-29 02:29:00.0	ünïcode			User4	User4						array()														100%_Wool	100%_Wool	0		0																											101568	101567					7168											
+enwiki		page	create	2026-11-29 11:24:00.0																											0																																														
+enwiki		revision	create	2026-11-30 02:36:00.0	fix typo			User25	User25						array()														List_of_Y	List_of_Y	0		0																											101576	101575					5693											
+enwiki		revision	create	2026-11-30 02:44:00.0				User14	User14					array(bot)	array()														Tab\Slash	Tab\Slash	0		0																											101578	101577					1278											
+enwikinews		revision	create	2026-11-30 07:59:00.0	fix typo			192.0.2.7	192.0.2.7					array()	array()														100%_Wool	100%_Wool	14		0																											101579	101578					2308											
+frwiki		page	create	2026-11-29 22:06:00.0																											0																																														
+frwiki		revision	create	2026-11-30 00:04:00.0				User32	User32					array()	array()														Election_2026	Election_2026	2		0																											101596	101595					7741											
+enwiki		revision	create	2026-12-01 02:13:00.0				User29	User29						array()														100%_Wool	100%_Wool	0		0																											101605	0					1393											
+enwiki		revision	create	2026-12-01 00:54:00.0	ünïcode			User19	User19					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101607	101606					421											
+enwikinews		revision	create	2026-12-01 02:44:00.0				User24	User24					array()	array()														100%_Wool	100%_Wool	1		0																											101613	101612					7412											
+dewiki		revision	create	2026-11-29 21:43:00.0	fix typo			User11	User11						array()														Earthquake_in_X	Earthquake_in_X	14		0																											101614	101613					5237											
+enwiki		revision	create	2026-11-30 00:20:00.0	ünïcode			User39	User39					array()	array()														O'Brien	O'Brien	0		0																											101619	101618					2091											
+enwiki		page	create	2026-11-29 17:56:00.0																											0																																														
+enwiki		revision	create	2026-11-29 17:10:00.0	fix typo			User23	User23					array()	array()														A_B_C	A_B_C	0		0																											101632	101631					5504											
+eswiki		page	create	2026-11-29 13:59:00.0																											0																																														
+enwiki		revision	create	2026-11-29 22:16:00.0	ünïcode			User39	User39						array()														List_of_Y	List_of_Y	1		0																											101645	101644					726											
+eswiki		revision	create	2026-11-29 02:44:00.0				User9	User9						array()														Tab\Slash	Tab\Slash	0		0																											101649	101648					4408											
+itwiki		revision	create	2026-12-01 02:07:00.0	Undid revision 123 by [[User:X]]			User17	User17						array()														100%_Wool	100%_Wool	1		0																											101651	101650					-361											
+dewiki		revision	create	2026-11-29 14:46:00.0	fix typo			User1	User1					array()	array()														Paris	Paris	0		0																											101658	101657					1706											
+enwiki		revision	create	2026-11-30 19:00:00.0	fix typo			User37	User37					array()	array()														List_of_Y	List_of_Y	0		0																											101664	101663					959											
+frwiki		user	create	2026-11-29 12:16:00.0																																																																									
+enwiki		page	move	2026-11-30 00:17:00.0																											0																																														
+enwiki		revision	create	2026-11-29 04:23:00.0	ünïcode			User33	User33						array()														List_of_Y	List_of_Y	0		0																											101682	101681					716											
+enwiki		revision	create	2026-11-29 07:48:00.0	fix typo			User16	User16						array()														O'Brien	O'Brien	0		0																											101683	0					4183											
+frwiki		page	move	2026-11-30 15:07:00.0																											0																																														
+enwiki		revision	create	2026-11-30 15:59:00.0	ünïcode			User7	User7						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101690	0					3916											
+itwiki		revision	create	2026-11-29 02:32:00.0	fix typo			User24	User24					array()	array()														Tab\Slash	Tab\Slash	0		0																											101694	0					5075											
+dewiki		revision	create	2026-12-01 01:29:00.0	Undid revision 123 by [[User:X]]			User4	User4					array()	array()														List_of_Y	List_of_Y	1		0																											101703	101702					-396											
+enwiki		page	create	2026-11-30 15:16:00.0																											0																																														
+dewiki		revision	create	2026-11-29 17:41:00.0	Undid revision 123 by [[User:X]]			2001:db8::1	2001:db8::1					array()	array()														List_of_Y	List_of_Y	0		0																											101717	0					3275											
+enwiki		revision	create	2026-11-29 19:29:00.0	Undid revision 123 by [[User:X]]			User18	User18						array()														Earthquake_in_X	Earthquake_in_X	1		0																											101720	101719					1138											
+enwiki		revision	create	2026-11-30 00:43:00.0	fix typo			User4	User4					array()	array()														Paris	Paris	1		0																											101724	101723					6062											
+enwiki		revision	create	2026-11-29 09:50:00.0	Undid revision 123 by [[User:X]]			User2	User2					array()	array()														A_B_C	A_B_C	0		0																											101728	101727					4767											
+frwiki		revision	create	2026-11-29 04:38:00.0	Undid revision 123 by [[User:X]]			User35	User35					array()	array()														100%_Wool	100%_Wool	0		0																											101731	0					1939											
+itwiki		user	create	2026-11-29 16:08:00.0																																																																									
+dewiki		revision	create	2026-11-30 05:05:00.0				User36	User36						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101739	101738					2406											
+enwiki		revision	create	2026-11-29 00:57:00.0				User8	User8						array()														List_of_Y	List_of_Y	0		0																											101740	0					4174											
+enwiki		revision	create	2026-11-30 16:35:00.0	ünïcode			User36	User36					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101748	101747					2188											
+frwiki		revision	create	2026-12-01 02:03:00.0	ünïcode			User20	User20					array()	array()														Paris	Paris	0		0																											101754	101753					3571											
+enwiki		revision	create	2026-11-29 13:05:00.0	ünïcode			User8	User8						array()														Python_(language)	Python_(language)	0		0																											101760	101759					3892											
+enwiki		user	create	2026-11-29 20:13:00.0																																																																									
+dewiki		revision	create	2026-11-30 19:26:00.0	fix typo			User36	User36						array()														A_B_C	A_B_C	2		0																											101767	101766					5163											
+eswiki		revision	create	2026-11-29 12:23:00.0	Undid revision 123 by [[User:X]]			2001:db8::1	2001:db8::1					array()	array()														100%_Wool	100%_Wool	0		0																											101775	101774					7702											
+eswiki		revision	create	2026-11-29 02:38:00.0	Undid revision 123 by [[User:X]]			User2	User2						array()														Tab\Slash	Tab\Slash	0		0																											101780	101779					7756											
+enwiki		page	create	2026-11-29 05:05:00.0																											0																																														
+enwiki		revision	create	2026-11-29 00:01:00.0	Undid revision 123 by [[User:X]]			User30	User30						array()														List_of_Y	List_of_Y	0		0																											101785	0					3716											
+enwiki		revision	create	2026-11-30 10:03:00.0	Undid revision 123 by [[User:X]]			User4	User4					array()	array()														Election_2026	Election_2026	14		0																											101792	0					2308											
+frwiki		revision	create	2026-11-29 06:38:00.0	Undid revision 123 by [[User:X]]			User27	User27					array()	array()														List_of_Y	List_of_Y	0		0																											101798	101797					-1728											
+eswiki		revision	create	2026-11-29 02:37:00.0	fix typo			User14	User14						array()														O'Brien	O'Brien	14		0																											101800	0					5731											
+enwiki		revision	create	2026-11-29 03:53:00.0	fix typo			User27	User27					array()	array()														100%_Wool	100%_Wool	2		0																											101801	101800					-1065											
+dewiki		revision	create	2026-11-30 06:40:00.0	fix typo			User13	User13					array()	array()														List_of_Y	List_of_Y	0		0																											101802	101801					2272											
+eswiki		revision	create	2026-11-30 22:45:00.0	Undid revision 123 by [[User:X]]			User25	User25					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101803	101802					3019											
+eswiki		revision	create	2026-11-30 16:15:00.0	ünïcode			User1	User1						array()														O'Brien	O'Brien	0		0																											101805	101804					6303											
+dewiki		revision	create	2026-12-01 01:27:00.0	ünïcode			User14	User14					array(bot)	array()														100%_Wool	100%_Wool	1		0																											101814	101813					5813											
+dewiki		revision	create	2026-11-30 19:03:00.0	fix typo			User8	User8					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101820	101819					7134											
+enwiki		revision	create	2026-12-01 02:49:00.0	Undid revision 123 by [[User:X]]			User9	User9					array()	array()														Election_2026	Election_2026	0		0																											101822	101821					-1161											
+frwiki		revision	create	2026-11-29 10:10:00.0	Undid revision 123 by [[User:X]]			User15	User15						array()														List_of_Y	List_of_Y	0		0																											101825	101824					4976											
+itwiki		revision	create	2026-12-01 02:57:00.0	ünïcode			User14	User14						array()														O'Brien	O'Brien	0		0																											101827	101826					2730											
+dewiki		revision	create	2026-11-29 23:12:00.0	fix typo			User21	User21						array()														100%_Wool	100%_Wool	0		0																											101831	0					6402											
+enwiki		revision	create	2026-11-30 21:12:00.0				User36	User36					array()	array()														Paris	Paris	0		0																											101837	0					2166											
+frwiki		revision	create	2026-11-30 08:23:00.0	fix typo			User18	User18						array()														Python_(language)	Python_(language)	0		0																											101843	101842					-1794											
+dewiki		revision	create	2026-11-29 04:52:00.0				User27	User27						array()														Python_(language)	Python_(language)	0		0																											101844	0					6832											
+itwiki		revision	create	2026-11-29 10:56:00.0	Undid revision 123 by [[User:X]]			2001:db8::1	2001:db8::1						array()														100%_Wool	100%_Wool	0		0																											101850	101849					6974											
+enwiki		revision	create	2026-11-29 23:21:00.0	ünïcode			User1	User1					array()	array()														A_B_C	A_B_C	0		0																											101858	101857					-843											
+dewiki		revision	create	2026-11-30 20:25:00.0	Undid revision 123 by [[User:X]]			192.0.2.7	192.0.2.7						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											101859	101858					3651											
+eswiki		revision	create	2026-11-29 15:28:00.0	ünïcode			User23	User23					array()	array()														Paris	Paris	2		0																											101861	101860					45											
+enwiki		page	move	2026-11-29 13:05:00.0																											0																																														
+itwiki		revision	create	2026-11-29 07:23:00.0	Undid revision 123 by [[User:X]]			192.0.2.7	192.0.2.7						array()														Python_(language)	Python_(language)	0		0																											101870	101869					1305											
+enwiki		revision	create	2026-11-29 15:34:00.0	fix typo			User38	User38					array()	array()														List_of_Y	List_of_Y	0		0																											101876	101875					7193											
+dewiki		revision	create	2026-12-01 00:13:00.0	fix typo			User13	User13					array(bot)	array()														100%_Wool	100%_Wool	2		0																											101877	101876					530											
+eswiki		revision	create	2026-11-30 00:27:00.0				User14	User14					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											101880	101879					5672											
+enwiki		revision	create	2026-11-29 23:50:00.0	ünïcode			User14	User14					array()	array()														List_of_Y	List_of_Y	14		0																											101881	101880					1309											
+enwiki		revision	create	2026-11-30 16:03:00.0	ünïcode			User4	User4						array()														Election_2026	Election_2026	2		0																											101885	101884					328											
+enwiki		revision	create	2026-11-30 13:49:00.0	fix typo			User22	User22					array()	array()														Python_(language)	Python_(language)	14		0																											101888	101887					3079											
+enwiki		user	create	2026-11-29 18:20:00.0																																																																									
+enwiki		revision	create	2026-11-30 18:31:00.0	fix typo			User30	User30					array()	array()														Paris	Paris	14		0																											101899	101898					6194											
+itwiki		revision	create	2026-11-30 02:25:00.0				User25	User25					array()	array()														A_B_C	A_B_C	0		0																											101901	101900					7381											
+frwiki		revision	create	2026-11-30 13:39:00.0	fix typo			User9	User9						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101909	101908					4533											
+enwiki		revision	create	2026-11-29 17:35:00.0	ünïcode			User1	User1						array()														List_of_Y	List_of_Y	14		0																											101915	101914					5858											
+enwiki		revision	create	2026-11-29 11:35:00.0				User7	User7						array()														O'Brien	O'Brien	0		0																											101920	101919					7989											
+frwiki		revision	create	2026-11-29 11:51:00.0				User18	User18					array(bot)	array()														A_B_C	A_B_C	1		0																											101926	101925					4181											
+enwiki		revision	create	2026-11-29 23:51:00.0				User27	User27					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											101928	0					-246											
+itwiki		revision	create	2026-11-29 01:47:00.0				192.0.2.7	192.0.2.7					array()	array()														Election_2026	Election_2026	0		0																											101931	101930					2942											
+eswiki		revision	create	2026-11-29 00:20:00.0	fix typo			User10	User10						array()														O'Brien	O'Brien	0		0																											101932	101931					7982											
+dewiki		user	create	2026-11-30 10:25:00.0																																																																									
+enwiki		revision	create	2026-11-29 21:45:00.0				User22	User22						array()														List_of_Y	List_of_Y	0		0																											101942	101941					-1451											
+dewiki		revision	create	2026-11-29 19:40:00.0	ünïcode			User3	User3					array()	array()														List_of_Y	List_of_Y	2		0																											101950	101949					6138											
+eswiki		revision	create	2026-11-29 16:51:00.0	ünïcode			User23	User23						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101953	101952					1097											
+enwiki		revision	create	2026-11-29 10:57:00.0	Undid revision 123 by [[User:X]]			User39	User39						array()														Paris	Paris	0		0																											101959	101958					3346											
+enwiki		revision	create	2026-11-30 08:54:00.0	Undid revision 123 by [[User:X]]			User9	User9						array()														Earthquake_in_X	Earthquake_in_X	0		0																											101965	101964					7393											
+enwiki		revision	create	2026-11-29 02:37:00.0	ünïcode			User38	User38					array()	array()														Election_2026	Election_2026	0		0																											101974	101973					2204											
+eswiki		user	create	2026-11-30 23:19:00.0																																																																									
+dewiki		revision	create	2026-11-30 06:58:00.0	ünïcode			User36	User36						array()														Python_(language)	Python_(language)	0		0																											101985	101984					3205											
+itwiki		page	create	2026-12-01 02:47:00.0																											0																																														
+enwiki		revision	create	2026-11-30 07:16:00.0	ünïcode			User5	User5					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											101993	101992					-1437											
+frwiki		revision	create	2026-11-29 23:18:00.0	Undid revision 123 by [[User:X]]			2001:db8::1	2001:db8::1						array()														List_of_Y	List_of_Y	0		0																											102001	102000					6194											
+enwiki		revision	create	2026-11-29 15:54:00.0	ünïcode			User14	User14					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102004	102003					2946											
+dewiki		revision	create	2026-11-30 06:06:00.0	Undid revision 123 by [[User:X]]			User24	User24					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102013	102012					5878											
+enwiki		revision	create	2026-11-29 17:20:00.0				User30	User30						array()														O'Brien	O'Brien	1		0																											102016	102015					7227											
+enwiki		revision	create	2026-11-30 05:21:00.0	fix typo			User8	User8						array()														Election_2026	Election_2026	1		0																											102025	102024					3410											
+enwiki		revision	create	2026-11-30 06:29:00.0	Undid revision 123 by [[User:X]]			User36	User36					array()	array()														A_B_C	A_B_C	0		0																											102031	102030					1240											
+frwiki		revision	create	2026-11-30 09:45:00.0				User13	User13					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	2		0																											102035	0					6436											
+eswiki		revision	create	2026-11-30 03:12:00.0				User3	User3						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102039	0					2595											
+enwiki		revision	create	2026-11-29 00:36:00.0	ünïcode			User6	User6						array()														Paris	Paris	0		0																											102048	102047					2381											
+dewiki		revision	create	2026-11-29 02:38:00.0				User32	User32					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102055	102054					-1639											
+frwiki		revision	create	2026-11-30 05:23:00.0	fix typo			User16	User16					array()	array()														A_B_C	A_B_C	2		0																											102062	0					591											
+frwiki		revision	create	2026-11-29 05:19:00.0				User26	User26					array(bot)	array()														O'Brien	O'Brien	1		0																											102064	102063					-1753											
+enwiki		revision	create	2026-11-29 00:15:00.0				User30	User30						array()														Election_2026	Election_2026	14		0																											102068	102067					3497											
+enwiki		revision	create	2026-11-29 14:32:00.0	Undid revision 123 by [[User:X]]			User12	User12					array()	array()														List_of_Y	List_of_Y	0		0																											102072	102071					3433											
+dewiki		revision	create	2026-11-30 02:32:00.0	fix typo			User11	User11						array()														List_of_Y	List_of_Y	0		0																											102074	102073					-261											
+enwiki		revision	create	2026-12-01 02:02:00.0	fix typo			User12	User12					array(bot)	array()														100%_Wool	100%_Wool	2		0																											102075	102074					1750											
+enwiki		revision	create	2026-11-30 02:15:00.0	Undid revision 123 by [[User:X]]			User6	User6						array()														Python_(language)	Python_(language)	0		0																											102082	102081					6784											
+eswiki		revision	create	2026-11-30 07:02:00.0	Undid revision 123 by [[User:X]]			User9	User9					array()	array()														Election_2026	Election_2026	0		0																											102088	0					6896											
+dewiki		revision	create	2026-12-01 01:36:00.0	fix typo			User30	User30						array()														Tab\Slash	Tab\Slash	0		0																											102090	0					5924											
+enwiki		revision	create	2026-11-29 22:50:00.0	fix typo			User3	User3						array()														Paris	Paris	0		0																											102091	102090					2395											
+enwiki		revision	create	2026-11-30 05:28:00.0				User27	User27						array()														100%_Wool	100%_Wool	0		0																											102097	102096					545											
+enwiki		revision	create	2026-12-01 00:55:00.0	ünïcode			User37	User37					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102099	102098					7159											
+enwiki		revision	create	2026-11-29 15:46:00.0				User37	User37					array()	array()														100%_Wool	100%_Wool	0		0																											102108	102107					6239											
+enwiki		revision	create	2026-11-29 01:34:00.0	Undid revision 123 by [[User:X]]			User23	User23						array()														O'Brien	O'Brien	2		0																											102115	102114					6369											
+eswiki		revision	create	2026-11-29 08:30:00.0	fix typo			User22	User22						array()														O'Brien	O'Brien	0		0																											102120	102119					-588											
+eswiki		revision	create	2026-11-30 20:47:00.0				User17	User17						array()														Earthquake_in_X	Earthquake_in_X	2		0																											102124	0					3908											
+enwiki		revision	create	2026-11-30 07:21:00.0				User31	User31						array()														List_of_Y	List_of_Y	0		0																											102131	102130					2421											
+enwiki		revision	create	2026-11-30 14:18:00.0				User10	User10						array()														List_of_Y	List_of_Y	0		0																											102134	102133					2020											
+enwiki		revision	create	2026-11-30 13:12:00.0				User17	User17						array()														Election_2026	Election_2026	1		0																											102137	102136					7752											
+enwikinews		revision	create	2026-11-30 00:47:00.0	fix typo			User2	User2					array()	array()														List_of_Y	List_of_Y	14		0																											102144	102143					1389											
+frwiki		user	create	2026-11-29 07:30:00.0																																																																									
+enwiki		user	create	2026-11-30 16:41:00.0																																																																									
+dewiki		revision	create	2026-11-29 06:28:00.0	ünïcode			User14	User14					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102164	102163					4544											
+enwiki		revision	create	2026-12-01 02:51:00.0	fix typo			User29	User29						array()														O'Brien	O'Brien	0		0																											102168	0					4231											
+enwiki		revision	create	2026-11-30 17:24:00.0				User5	User5					array()	array()														O'Brien	O'Brien	0		0																											102171	102170					1481											
+dewiki		revision	create	2026-11-29 11:00:00.0	ünïcode			User33	User33					array()	array()														A_B_C	A_B_C	0		0																											102173	102172					772											
+enwiki		revision	create	2026-11-29 07:56:00.0				User36	User36						array()														100%_Wool	100%_Wool	0		0																											102175	102174					-617											
+enwiki		revision	create	2026-11-30 04:21:00.0	fix typo			User1	User1					array()	array()														Python_(language)	Python_(language)	0		0																											102181	102180					-1940											
+eswiki		revision	create	2026-11-30 08:14:00.0				User3	User3						array()														A_B_C	A_B_C	0		0																											102190	102189					3255											
+enwiki		revision	create	2026-12-01 00:44:00.0	Undid revision 123 by [[User:X]]			User8	User8						array()														100%_Wool	100%_Wool	14		0																											102198	102197					6348											
+enwiki		revision	create	2026-11-30 23:39:00.0	ünïcode			User34	User34					array()	array()														Paris	Paris	14		0																											102207	102206					7363											
+enwiki		revision	create	2026-11-30 15:28:00.0	Undid revision 123 by [[User:X]]			User5	User5					array()	array()														Election_2026	Election_2026	14		0																											102213	102212					7698											
+dewiki		revision	create	2026-11-29 00:39:00.0	Undid revision 123 by [[User:X]]			User34	User34					array(bot)	array()														O'Brien	O'Brien	0		0																											102215	102214					1326											
+frwiki		revision	create	2026-12-01 00:01:00.0	fix typo			User10	User10					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102221	102220					2926											
+enwiki		revision	create	2026-12-01 00:46:00.0	ünïcode			User35	User35						array()														Election_2026	Election_2026	1		0																											102229	102228					351											
+itwiki		revision	create	2026-11-30 06:14:00.0	fix typo			User15	User15					array()	array()														100%_Wool	100%_Wool	0		0																											102236	102235					4489											
+dewiki		revision	create	2026-11-30 14:32:00.0	ünïcode			User25	User25					array(bot)	array()														A_B_C	A_B_C	0		0																											102238	102237					6130											
+dewiki		revision	create	2026-11-29 13:58:00.0	Undid revision 123 by [[User:X]]			2001:db8::1	2001:db8::1						array()														Paris	Paris	0		0																											102241	102240					-455											
+enwiki		revision	create	2026-11-30 09:24:00.0	fix typo			User19	User19					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102247	102246					258											
+dewiki		revision	create	2026-11-29 21:27:00.0	Undid revision 123 by [[User:X]]			User12	User12					array()	array()														Python_(language)	Python_(language)	0		0																											102252	102251					823											
+enwiki		revision	create	2026-11-30 12:17:00.0	ünïcode			User10	User10						array()														Paris	Paris	1		0																											102256	102255					1164											
+eswiki		page	create	2026-11-29 14:02:00.0																											0																																														
+frwiki		revision	create	2026-11-30 20:46:00.0	Undid revision 123 by [[User:X]]			User23	User23					array()	array()														A_B_C	A_B_C	0		0																											102267	102266					-932											
+enwiki		revision	create	2026-11-29 01:53:00.0	ünïcode			User5	User5						array()														Paris	Paris	0		0																											102270	102269					-587											
+itwiki		revision	create	2026-11-30 14:14:00.0	ünïcode			User0	User0						array()														Paris	Paris	0		0																											102273	102272					-229											
+enwiki		revision	create	2026-11-29 11:02:00.0	ünïcode			User25	User25						array()														100%_Wool	100%_Wool	0		0																											102274	102273					-810											
+dewiki		revision	create	2026-11-30 08:11:00.0				User35	User35					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102283	102282					7417											
+dewiki		revision	create	2026-11-30 00:00:00.0	fix typo			User30	User30					array()	array()														Paris	Paris	0		0																											102285	102284					5111											
+enwiki		revision	create	2026-11-30 00:24:00.0				User21	User21						array()														Paris	Paris	0		0																											102292	0					-706											
+enwiki		revision	create	2026-11-29 03:05:00.0				User1	User1						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102297	102296					4470											
+dewiki		revision	create	2026-11-30 15:28:00.0	Undid revision 123 by [[User:X]]			User12	User12						array()														Python_(language)	Python_(language)	0		0																											102299	102298					4204											
+enwiki		revision	create	2026-11-30 08:55:00.0	ünïcode			User17	User17					array()	array()														Tab\Slash	Tab\Slash	0		0																											102301	102300					6507											
+frwiki		revision	create	2026-12-01 00:02:00.0				User37	User37					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											102304	102303					-967											
+dewiki		revision	create	2026-11-29 12:23:00.0				User9	User9					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	2		0																											102311	102310					-665											
+dewiki		revision	create	2026-11-29 04:18:00.0	ünïcode			User15	User15					array()	array()														Tab\Slash	Tab\Slash	0		0																											102320	102319					-1232											
+frwiki		revision	create	2026-12-01 02:13:00.0	Undid revision 123 by [[User:X]]			User31	User31					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102325	102324					5161											
+frwiki		revision	create	2026-11-30 17:17:00.0	Undid revision 123 by [[User:X]]			User31	User31					array(bot)	array()														100%_Wool	100%_Wool	0		0																											102333	102332					-117											
+dewiki		revision	create	2026-11-30 23:19:00.0	ünïcode			User17	User17						array()														100%_Wool	100%_Wool	14		0																											102342	102341					1949											
+frwiki		revision	create	2026-11-29 04:35:00.0	ünïcode			User11	User11					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102347	102346					1178											
+enwiki		revision	create	2026-11-29 09:42:00.0	ünïcode			User26	User26						array()														100%_Wool	100%_Wool	0		0																											102355	102354					4423											
+frwiki		revision	create	2026-11-30 12:42:00.0				User9	User9						array()														Python_(language)	Python_(language)	2		0																											102359	102358					7112											
+enwiki		revision	create	2026-11-29 22:35:00.0	fix typo			User29	User29						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											102361	102360					7852											
+frwiki		revision	create	2026-11-29 02:09:00.0	Undid revision 123 by [[User:X]]			User6	User6					array()	array()														A_B_C	A_B_C	2		0																											102370	102369					7025											
+dewiki		revision	create	2026-11-30 06:25:00.0				User0	User0					array()	array()														O'Brien	O'Brien	1		0																											102375	102374					4146											
+frwiki		revision	create	2026-12-01 02:26:00.0				User15	User15						array()														Election_2026	Election_2026	1		0																											102379	102378					-1042											
+eswiki		revision	create	2026-11-29 20:45:00.0	Undid revision 123 by [[User:X]]			User25	User25						array()														List_of_Y	List_of_Y	0		0																											102381	102380					5583											
+eswiki		revision	create	2026-11-29 22:36:00.0				User27	User27						array()														Tab\Slash	Tab\Slash	0		0																											102388	102387					7285											
+itwiki		revision	create	2026-11-29 01:21:00.0	ünïcode			User17	User17						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102397	102396					5298											
+enwiki		revision	create	2026-11-30 03:44:00.0	Undid revision 123 by [[User:X]]			User13	User13					array()	array()														List_of_Y	List_of_Y	0		0																											102405	102404					3477											
+enwiki		revision	create	2026-11-29 20:53:00.0				User4	User4						array()														Election_2026	Election_2026	1		0																											102413	0					5876											
+enwiki		revision	create	2026-11-29 01:37:00.0	Undid revision 123 by [[User:X]]			User26	User26					array()	array()														O'Brien	O'Brien	0		0																											102420	0					6279											
+enwiki		revision	create	2026-11-30 06:14:00.0				User27	User27					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	1		0																											102421	102420					4121											
+frwiki		revision	create	2026-11-29 12:40:00.0	ünïcode			User34	User34					array()	array()														O'Brien	O'Brien	2		0																											102428	102427					6060											
+dewiki		revision	create	2026-12-01 02:38:00.0				User2	User2						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											102430	102429					7768											
+enwiki		revision	create	2026-11-29 11:36:00.0	ünïcode			User39	User39					array()	array()														Tab\Slash	Tab\Slash	0		0																											102438	102437					6896											
+eswiki		revision	create	2026-11-29 19:46:00.0				User18	User18					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102439	0					-1023											
+itwiki		revision	create	2026-11-29 23:24:00.0	fix typo			User38	User38					array()	array()														100%_Wool	100%_Wool	0		0																											102442	102441					323											
+enwiki		revision	create	2026-11-30 11:09:00.0				User23	User23					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102450	102449					6078											
+itwiki		revision	create	2026-11-29 12:53:00.0				User4	User4					array(bot)	array()														A_B_C	A_B_C	0		0																											102453	102452					2974											
+enwiki		revision	create	2026-11-30 16:48:00.0				User19	User19						array()														List_of_Y	List_of_Y	0		0																											102455	102454					-1112											
+eswiki		revision	create	2026-11-30 04:58:00.0	fix typo			User36	User36					array()	array()														List_of_Y	List_of_Y	1		0																											102458	102457					2122											
+enwikinews		revision	create	2026-12-01 00:12:00.0	fix typo			User19	User19						array()														Earthquake_in_X	Earthquake_in_X	0		0																											102464	0					2617											
+enwiki		user	create	2026-11-30 12:56:00.0																																																																									
+enwiki		revision	create	2026-11-29 02:58:00.0	ünïcode			User3	User3					array()	array()														O'Brien	O'Brien	0		0																											102474	102473					-88											
+frwiki		revision	create	2026-11-30 22:22:00.0				User24	User24						array()														List_of_Y	List_of_Y	0		0																											102480	102479					2623											
+eswiki		revision	create	2026-11-30 09:12:00.0				User24	User24						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											102484	102483					-56											
+enwiki		revision	create	2026-11-30 15:16:00.0	ünïcode			User32	User32						array()														List_of_Y	List_of_Y	0		0																											102492	102491					-1900											
+enwiki		revision	create	2026-11-29 17:40:00.0	ünïcode			User19	User19						array()														List_of_Y	List_of_Y	0		0																											102498	102497					2714											
+enwiki		revision	create	2026-11-30 19:39:00.0	Undid revision 123 by [[User:X]]			User26	User26						array()														Earthquake_in_X	Earthquake_in_X	0		0																											102506	102505					6785											
+eswiki		revision	create	2026-11-29 14:26:00.0	Undid revision 123 by [[User:X]]			User5	User5						array()														Election_2026	Election_2026	0		0																											102510	102509					1322											
+enwiki		revision	create	2026-11-30 12:06:00.0	fix typo			User28	User28						array()														Tab\Slash	Tab\Slash	0		0																											102518	102517					7345											
+dewiki		revision	create	2026-11-30 10:16:00.0				User31	User31					array()	array()														Earthquake_in_X	Earthquake_in_X	14		0																											102522	102521					-1121											
+enwiki		revision	create	2026-11-29 06:15:00.0	fix typo			User26	User26					array()	array()														100%_Wool	100%_Wool	2		0																											102528	0					-916											
+enwiki		revision	create	2026-11-30 11:04:00.0	ünïcode			User7	User7					array()	array()														Paris	Paris	0		0																											102530	0					3323											
+enwiki		revision	create	2026-11-29 08:11:00.0	fix typo			User22	User22					array()	array()														O'Brien	O'Brien	0		0																											102535	102534					4434											
+enwiki		revision	create	2026-11-30 17:15:00.0	ünïcode			User14	User14					array()	array()														Python_(language)	Python_(language)	14		0																											102540	102539					-1789											
+eswiki		revision	create	2026-11-30 09:31:00.0	ünïcode			192.0.2.7	192.0.2.7						array()														Paris	Paris	0		0																											102547	102546					5826											
+frwiki		revision	create	2026-11-29 18:56:00.0	ünïcode			192.0.2.7	192.0.2.7					array()	array()														Python_(language)	Python_(language)	0		0																											102549	102548					5131											
+eswiki		revision	create	2026-11-29 10:30:00.0	ünïcode			192.0.2.7	192.0.2.7						array()														List_of_Y	List_of_Y	1		0																											102550	102549					1375											
+enwiki		revision	create	2026-11-29 09:25:00.0	Undid revision 123 by [[User:X]]			User36	User36					array()	array()														Paris	Paris	0		0																											102553	102552					2676											
+enwiki		revision	create	2026-11-30 08:48:00.0	Undid revision 123 by [[User:X]]			User18	User18					array()	array()														O'Brien	O'Brien	2		0																											102556	102555					-1785											
+enwiki		revision	create	2026-11-29 13:16:00.0	fix typo			User18	User18					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102560	102559					2461											
+dewiki		user	create	2026-11-30 10:07:00.0																																																																									
+frwiki		user	create	2026-11-30 15:19:00.0																																																																									
+enwiki		revision	create	2026-11-30 17:11:00.0	fix typo			User16	User16					array()	array()														Paris	Paris	14		0																											102572	102571					1858											
+dewiki		revision	create	2026-11-29 04:34:00.0	ünïcode			User23	User23						array()														O'Brien	O'Brien	0		0																											102573	102572					1778											
+enwiki		page	move	2026-11-30 01:05:00.0																											0																																														
+enwiki		revision	create	2026-11-29 20:06:00.0				User19	User19						array()														List_of_Y	List_of_Y	0		0																											102580	102579					3478											
+dewiki		revision	create	2026-11-30 06:49:00.0	fix typo			User12	User12						array()														Paris	Paris	2		0																											102588	102587					-77											
+itwiki		revision	create	2026-11-29 03:12:00.0	Undid revision 123 by [[User:X]]			User5	User5					array()	array()														A_B_C	A_B_C	0		0																											102590	0					6860											
+enwiki		revision	create	2026-11-30 15:17:00.0	ünïcode			User12	User12						array()														Earthquake_in_X	Earthquake_in_X	1		0																											102597	102596					1346											
+itwiki		revision	create	2026-11-29 21:05:00.0	Undid revision 123 by [[User:X]]			User1	User1					array(bot)	array()														List_of_Y	List_of_Y	2		0																											102601	102600					5185											
+enwiki		revision	create	2026-11-30 18:17:00.0	fix typo			User13	User13						array()														Paris	Paris	0		0																											102606	0					7552											
+dewiki		revision	create	2026-11-29 13:26:00.0	fix typo			User31	User31						array()														Election_2026	Election_2026	14		0																											102614	102613					-1308											
+enwiki		revision	create	2026-11-29 04:49:00.0	Undid revision 123 by [[User:X]]			User17	User17						array()														Python_(language)	Python_(language)	0		0																											102622	0					-112											
+enwiki		revision	create	2026-11-29 16:13:00.0				User14	User14					array()	array()														A_B_C	A_B_C	0		0																											102624	0					970											
+eswiki		revision	create	2026-11-29 13:19:00.0	Undid revision 123 by [[User:X]]			User38	User38					array()	array()														100%_Wool	100%_Wool	1		0																											102632	102631					748											
+enwiki		revision	create	2026-11-30 03:46:00.0				2001:db8::1	2001:db8::1					array()	array()														A_B_C	A_B_C	2		0																											102641	102640					6453											
+enwiki		revision	create	2026-11-30 18:48:00.0	ünïcode			192.0.2.7	192.0.2.7						array()														Python_(language)	Python_(language)	0		0																											102646	0					1934											
+itwiki		revision	create	2026-12-01 00:20:00.0	fix typo			User28	User28					array()	array()														O'Brien	O'Brien	0		0																											102649	102648					4012											
+eswiki		revision	create	2026-11-29 22:18:00.0	ünïcode			User15	User15						array()														Earthquake_in_X	Earthquake_in_X	0		0																											102650	102649					5694											
+eswiki		revision	create	2026-11-30 03:22:00.0	ünïcode			User9	User9					array()	array()														O'Brien	O'Brien	0		0																											102652	102651					1534											
+dewiki		revision	create	2026-11-29 03:44:00.0	Undid revision 123 by [[User:X]]			User7	User7					array()	array()														100%_Wool	100%_Wool	14		0																											102660	102659					3613											
+itwiki		revision	create	2026-11-29 23:46:00.0	Undid revision 123 by [[User:X]]			User38	User38					array()	array()														A_B_C	A_B_C	0		0																											102662	0					4724											
+enwiki		revision	create	2026-11-30 17:13:00.0	ünïcode			User32	User32						array()														List_of_Y	List_of_Y	0		0																											102663	102662					7599											
+frwiki		revision	create	2026-11-30 06:58:00.0	ünïcode			User13	User13						array()														List_of_Y	List_of_Y	0		0																											102666	102665					2996											
+eswiki		revision	create	2026-11-30 01:27:00.0	fix typo			User21	User21					array()	array()														100%_Wool	100%_Wool	0		0																											102673	102672					2449											
+enwiki		revision	create	2026-11-30 16:33:00.0				User34	User34					array()	array()														A_B_C	A_B_C	0		0																											102679	0					5096											
+frwiki		user	create	2026-11-29 09:35:00.0																																																																									
+enwiki		revision	create	2026-11-30 11:43:00.0	Undid revision 123 by [[User:X]]			2001:db8::1	2001:db8::1					array()	array()														Tab\Slash	Tab\Slash	0		0																											102688	102687					-1626											
+frwiki		page	move	2026-11-30 06:15:00.0																											0																																														
+dewiki		page	move	2026-11-30 08:54:00.0																											0																																														
+frwiki		revision	create	2026-11-29 23:12:00.0				User18	User18					array()	array()														A_B_C	A_B_C	0		0																											102714	102713					-579											
+enwiki		revision	create	2026-11-30 18:11:00.0	fix typo			192.0.2.7	192.0.2.7						array()														Paris	Paris	0		0																											102716	102715					6456											
+dewiki		revision	create	2026-11-29 07:23:00.0				User37	User37					array()	array()														Python_(language)	Python_(language)	1		0																											102718	102717					4101											
+enwiki		revision	create	2026-11-29 19:03:00.0	Undid revision 123 by [[User:X]]			User32	User32					array()	array()														Election_2026	Election_2026	0		0																											102724	102723					4693											
+enwiki		revision	create	2026-11-30 05:28:00.0				User35	User35						array()														List_of_Y	List_of_Y	0		0																											102730	102729					4615											
+eswiki		revision	create	2026-12-01 02:35:00.0	Undid revision 123 by [[User:X]]			User36	User36						array()														Election_2026	Election_2026	0		0																											102739	102738					489											
+dewiki		page	move	2026-11-29 03:11:00.0																											0																																														
+enwiki		page	create	2026-11-30 22:07:00.0																											0																																														
+frwiki		revision	create	2026-11-29 10:19:00.0	Undid revision 123 by [[User:X]]			User3	User3						array()														A_B_C	A_B_C	0		0																											102760	102759					6693											
+enwiki		revision	create	2026-11-30 14:17:00.0				192.0.2.7	192.0.2.7					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102769	102768					5054											
+enwiki		revision	create	2026-11-29 13:58:00.0	fix typo			User6	User6					array()	array()														Paris	Paris	0		0																											102778	102777					5243											
+enwikinews		revision	create	2026-11-29 04:24:00.0	fix typo			User36	User36					array()	array()														100%_Wool	100%_Wool	0		0																											102779	102778					2552											
+enwiki		revision	create	2026-11-30 01:23:00.0				User8	User8						array()														O'Brien	O'Brien	14		0																											102785	102784					6669											
+dewiki		revision	create	2026-11-29 00:21:00.0				2001:db8::1	2001:db8::1						array()														Earthquake_in_X	Earthquake_in_X	1		0																											102793	0					17											
+eswiki		revision	create	2026-11-30 07:16:00.0	Undid revision 123 by [[User:X]]			User35	User35					array(bot)	array()														100%_Wool	100%_Wool	1		0																											102795	102794					6688											
+frwiki		revision	create	2026-11-29 13:04:00.0	fix typo			User34	User34					array()	array()														List_of_Y	List_of_Y	0		0																											102803	102802					1417											
+enwiki		revision	create	2026-11-29 12:17:00.0	ünïcode			User35	User35					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											102807	102806					2912											
+enwiki		revision	create	2026-12-01 02:20:00.0	Undid revision 123 by [[User:X]]			User1	User1						array()														100%_Wool	100%_Wool	1		0																											102815	102814					1784											
+enwiki		revision	create	2026-11-30 11:24:00.0				User21	User21					array()	array()														A_B_C	A_B_C	0		0																											102817	102816					329											
+enwiki		revision	create	2026-11-30 07:59:00.0				User34	User34					array()	array()														Python_(language)	Python_(language)	0		0																											102819	102818					2152											
+eswiki		revision	create	2026-11-30 02:36:00.0	Undid revision 123 by [[User:X]]			User16	User16						array()														Tab\Slash	Tab\Slash	0		0																											102828	102827					-1599											
+eswiki		revision	create	2026-11-29 07:35:00.0				User21	User21						array()														Tab\Slash	Tab\Slash	0		0																											102829	102828					2174											
+enwiki		revision	create	2026-11-30 14:50:00.0	ünïcode			User17	User17						array()														100%_Wool	100%_Wool	2		0																											102832	102831					5770											
+frwiki		revision	create	2026-11-29 02:54:00.0	fix typo			User3	User3						array()														Tab\Slash	Tab\Slash	0		0																											102841	102840					5198											
+eswiki		revision	create	2026-12-01 00:52:00.0				User16	User16					array()	array()														List_of_Y	List_of_Y	1		0																											102848	102847					858											
+frwiki		revision	create	2026-11-29 13:16:00.0	fix typo			User13	User13					array()	array()														O'Brien	O'Brien	0		0																											102854	102853					1760											
+dewiki		user	create	2026-11-29 10:27:00.0																																																																									
+dewiki		revision	create	2026-11-30 22:10:00.0				192.0.2.7	192.0.2.7					array()	array()														Election_2026	Election_2026	0		0																											102861	102860					6094											
+enwikinews		revision	create	2026-11-30 04:05:00.0	fix typo			User24	User24						array()														O'Brien	O'Brien	0		0																											102865	102864					4935											
+enwiki		revision	create	2026-11-29 19:57:00.0	ünïcode			192.0.2.7	192.0.2.7						array()														Tab\Slash	Tab\Slash	0		0																											102873	102872					4414											
+enwiki		revision	create	2026-11-29 06:14:00.0	ünïcode			User7	User7					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											102882	102881					5574											
+frwiki		revision	create	2026-11-29 16:27:00.0	fix typo			User12	User12						array()														List_of_Y	List_of_Y	0		0																											102883	102882					1431											
+itwiki		revision	create	2026-11-29 00:15:00.0				User3	User3					array()	array()														100%_Wool	100%_Wool	0		0																											102892	102891					-1775											
+enwiki		revision	create	2026-11-30 23:28:00.0	Undid revision 123 by [[User:X]]			User28	User28						array()														Tab\Slash	Tab\Slash	0		0																											102899	102898					583											
+enwiki		revision	create	2026-11-30 00:18:00.0	ünïcode			User28	User28					array(bot)	array()														Election_2026	Election_2026	0		0																											102904	102903					-172											
+frwiki		revision	create	2026-11-29 08:00:00.0				User15	User15						array()														100%_Wool	100%_Wool	0		0																											102906	102905					-28											
+eswiki		revision	create	2026-11-29 16:49:00.0	ünïcode			User11	User11						array()														Election_2026	Election_2026	0		0																											102915	102914					3318											
+eswiki		revision	create	2026-11-29 16:52:00.0	fix typo			User12	User12						array()														Earthquake_in_X	Earthquake_in_X	0		0																											102916	102915					1375											
+dewiki		page	move	2026-11-30 23:24:00.0																											0																																														
+enwiki		user	create	2026-11-29 09:34:00.0																																																																									
+frwiki		revision	create	2026-11-29 06:02:00.0	fix typo			User36	User36						array()														Tab\Slash	Tab\Slash	0		0																											102925	102924					2406											
+dewiki		revision	create	2026-11-29 14:16:00.0	Undid revision 123 by [[User:X]]			User13	User13					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											102931	102930					2940											
+itwiki		revision	create	2026-11-29 02:07:00.0	Undid revision 123 by [[User:X]]			User1	User1						array()														List_of_Y	List_of_Y	0		0																											102932	102931					-1900											
+enwiki		revision	create	2026-11-30 00:52:00.0				User26	User26					array()	array()														List_of_Y	List_of_Y	0		0																											102939	102938					3309											
+enwiki		revision	create	2026-11-30 21:00:00.0				User13	User13						array()														O'Brien	O'Brien	1		0																											102948	102947					1											
+enwiki		revision	create	2026-11-29 20:38:00.0				User12	User12					array()	array()														Earthquake_in_X	Earthquake_in_X	14		0																											102949	102948					2871											
+enwiki		revision	create	2026-11-29 06:36:00.0	Undid revision 123 by [[User:X]]			User16	User16					array()	array()														Paris	Paris	0		0																											102952	102951					4822											
+enwiki		revision	create	2026-11-30 16:11:00.0	fix typo			User33	User33					array()	array()														List_of_Y	List_of_Y	0		0																											102959	102958					775											
+enwiki		user	create	2026-11-29 15:22:00.0																																																																									
+enwiki		revision	create	2026-11-29 18:59:00.0	fix typo			User36	User36						array()														Tab\Slash	Tab\Slash	14		0																											102964	102963					-280											
+dewiki		revision	create	2026-11-30 11:46:00.0	fix typo			User34	User34					array()	array()														List_of_Y	List_of_Y	0		0																											102971	102970					1353											
+itwiki		revision	create	2026-11-29 13:50:00.0	Undid revision 123 by [[User:X]]			User27	User27						array()														O'Brien	O'Brien	0		0																											102978	102977					2941											
+enwiki		revision	create	2026-11-29 14:31:00.0				User34	User34						array()														List_of_Y	List_of_Y	0		0																											102986	102985					6018											
+enwiki		revision	create	2026-11-30 14:22:00.0	Undid revision 123 by [[User:X]]			User39	User39					array()	array()														Python_(language)	Python_(language)	0		0																											102988	102987					7165											
+frwiki		revision	create	2026-11-30 10:47:00.0	ünïcode			User9	User9					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											102993	102992					4043											
+enwiki		revision	create	2026-11-30 18:36:00.0	Undid revision 123 by [[User:X]]			User15	User15					array()	array()														Tab\Slash	Tab\Slash	0		0																											102999	102998					340											
+enwiki		revision	create	2026-11-30 09:24:00.0				User14	User14						array()														100%_Wool	100%_Wool	0		0																											103005	103004					919											
+eswiki		revision	create	2026-11-29 13:32:00.0				User7	User7						array()														Election_2026	Election_2026	0		0																											103009	103008					1676											
+enwiki		revision	create	2026-12-01 00:44:00.0				User9	User9					array()	array()														Tab\Slash	Tab\Slash	0		0																											103017	103016					5677											
+enwiki		revision	create	2026-11-29 16:54:00.0	fix typo			User3	User3					array()	array()														Tab\Slash	Tab\Slash	0		0																											103024	103023					698											
+frwiki		revision	create	2026-12-01 00:45:00.0	ünïcode			User3	User3					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103033	103032					-871											
+enwiki		revision	create	2026-11-30 23:55:00.0	ünïcode			User28	User28						array()														Paris	Paris	0		0																											103038	0					5476											
+dewiki		revision	create	2026-11-30 12:00:00.0	fix typo			User27	User27					array(bot)	array()														Election_2026	Election_2026	0		0																											103041	103040					-288											
+frwiki		page	move	2026-11-29 20:04:00.0																											0																																														
+enwiki		revision	create	2026-11-29 16:08:00.0	ünïcode			User20	User20					array()	array()														O'Brien	O'Brien	0		0																											103047	103046					-592											
+enwiki		revision	create	2026-11-29 08:38:00.0				User7	User7						array()														A_B_C	A_B_C	1		0																											103049	103048					1986											
+enwikinews		revision	create	2026-11-29 00:39:00.0	fix typo			User0	User0						array()														Earthquake_in_X	Earthquake_in_X	0		0																											103053	103052					2295											
+enwiki		user	create	2026-11-30 07:35:00.0																																																																									
+enwiki		revision	create	2026-12-01 00:14:00.0	Undid revision 123 by [[User:X]]			User6	User6						array()														Election_2026	Election_2026	0		0																											103058	103057					4204											
+enwiki		revision	create	2026-11-29 02:36:00.0	fix typo			User29	User29						array()														Python_(language)	Python_(language)	14		0																											103066	103065					7871											
+dewiki		revision	create	2026-12-01 00:01:00.0	Undid revision 123 by [[User:X]]			User38	User38					array()	array()														100%_Wool	100%_Wool	1		0																											103067	103066					5655											
+enwikinews		revision	create	2026-11-29 17:55:00.0	fix typo			User22	User22						array()														Paris	Paris	0		0																											103069	103068					2932											
+enwiki		page	move	2026-11-29 00:54:00.0																											0																																														
+enwiki		revision	create	2026-11-30 05:24:00.0	Undid revision 123 by [[User:X]]			User6	User6					array()	array()														Tab\Slash	Tab\Slash	0		0																											103082	103081					2203											
+enwiki		revision	create	2026-11-30 15:01:00.0	fix typo			User31	User31					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	0		0																											103090	0					3794											
+enwiki		revision	create	2026-11-30 11:59:00.0				User23	User23					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	0		0																											103092	103091					6198											
+enwiki		revision	create	2026-12-01 00:43:00.0	fix typo			User12	User12						array()														List_of_Y	List_of_Y	0		0																											103093	103092					4751											
+enwikinews		revision	create	2026-12-01 02:54:00.0	ünïcode			User38	User38					array()	array()														Election_2026	Election_2026	14		0																											103096	103095					3438											
+frwiki		revision	create	2026-11-29 04:49:00.0	ünïcode			User31	User31					array()	array()														A_B_C	A_B_C	0		0																											103097	103096					838											
+enwiki		revision	create	2026-11-30 22:14:00.0	Undid revision 123 by [[User:X]]			User34	User34						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103106	103105					2856											
+enwikinews		page	move	2026-11-30 15:03:00.0																											0																																														
+enwiki		user	create	2026-11-30 04:55:00.0																																																																									
+frwiki		revision	create	2026-11-30 15:51:00.0	ünïcode			User30	User30					array()	array()														Election_2026	Election_2026	0		0																											103116	103115					2795											
+enwiki		user	create	2026-11-29 21:22:00.0																																																																									
+enwiki		revision	create	2026-11-30 05:31:00.0	fix typo			2001:db8::1	2001:db8::1						array()														Election_2026	Election_2026	0		0																											103133	103132					2381											
+enwiki		page	move	2026-12-01 02:43:00.0																											0																																														
+eswiki		revision	create	2026-11-30 02:03:00.0				User31	User31						array()														Earthquake_in_X	Earthquake_in_X	0		0																											103145	103144					-1001											
+enwiki		revision	create	2026-11-29 03:06:00.0	fix typo			User29	User29					array()	array()														Election_2026	Election_2026	0		0																											103151	103150					2525											
+enwiki		revision	create	2026-11-29 12:27:00.0	ünïcode			User34	User34					array()	array()														A_B_C	A_B_C	0		0																											103153	103152					7122											
+enwiki		revision	create	2026-11-30 16:30:00.0	fix typo			User3	User3					array()	array()														Paris	Paris	0		0																											103155	103154					6493											
+dewiki		revision	create	2026-11-29 11:45:00.0	Undid revision 123 by [[User:X]]			User11	User11					array()	array()														100%_Wool	100%_Wool	0		0																											103161	0					5886											
+itwiki		revision	create	2026-11-29 01:03:00.0	fix typo			User22	User22					array(bot)	array()														List_of_Y	List_of_Y	0		0																											103169	103168					-867											
+enwiki		revision	create	2026-11-30 20:33:00.0				User32	User32					array()	array()														100%_Wool	100%_Wool	0		0																											103177	103176					5079											
+frwiki		revision	create	2026-11-29 22:02:00.0	ünïcode			User32	User32						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103184	0					5586											
+enwiki		revision	create	2026-11-30 01:32:00.0	Undid revision 123 by [[User:X]]			User12	User12					array()	array()														A_B_C	A_B_C	0		0																											103190	0					3969											
+dewiki		revision	create	2026-11-29 08:57:00.0	ünïcode			User18	User18						array()														A_B_C	A_B_C	0		0																											103197	103196					7127											
+frwiki		user	create	2026-11-29 15:09:00.0																																																																									
+enwiki		revision	create	2026-11-30 07:58:00.0	ünïcode			User9	User9					array()	array()														O'Brien	O'Brien	14		0																											103207	103206					-627											
+dewiki		revision	create	2026-11-30 23:05:00.0	Undid revision 123 by [[User:X]]			User7	User7						array()														A_B_C	A_B_C	0		0																											103214	0					-976											
+enwiki		revision	create	2026-11-30 00:13:00.0	ünïcode			User15	User15					array()	array()														100%_Wool	100%_Wool	0		0																											103220	103219					5468											
+enwiki		revision	create	2026-11-29 11:55:00.0	Undid revision 123 by [[User:X]]			User8	User8						array()														Python_(language)	Python_(language)	0		0																											103221	103220					6979											
+enwiki		user	create	2026-11-30 18:37:00.0																																																																									
+frwiki		page	move	2026-11-29 06:53:00.0																											0																																														
+enwiki		user	create	2026-11-30 16:48:00.0																																																																									
+enwiki		revision	create	2026-12-01 00:40:00.0	ünïcode			User34	User34					array(bot)	array()														Election_2026	Election_2026	1		0																											103238	103237					6426											
+frwiki		revision	create	2026-12-01 02:32:00.0	ünïcode			User22	User22					array(bot)	array()														Tab\Slash	Tab\Slash	0		0																											103244	103243					1064											
+enwiki		revision	create	2026-11-29 17:02:00.0				User1	User1					array()	array()														100%_Wool	100%_Wool	0		0																											103245	0					689											
+dewiki		revision	create	2026-11-29 00:26:00.0				User13	User13						array()														Earthquake_in_X	Earthquake_in_X	1		0																											103254	0					-1											
+frwiki		revision	create	2026-11-30 05:24:00.0	ünïcode			User36	User36					array(bot)	array()														Python_(language)	Python_(language)	0		0																											103262	103261					-1284											
+enwiki		revision	create	2026-11-29 08:31:00.0	ünïcode			User33	User33						array()														A_B_C	A_B_C	0		0																											103268	103267					7566											
+frwiki		revision	create	2026-11-29 01:00:00.0				User5	User5					array(bot)	array()														List_of_Y	List_of_Y	0		0																											103273	103272					1686											
+itwiki		revision	create	2026-11-30 19:01:00.0	ünïcode			User26	User26					array()	array()														100%_Wool	100%_Wool	1		0																											103276	103275					1013											
+frwiki		revision	create	2026-11-30 11:06:00.0	fix typo			User11	User11						array()														Tab\Slash	Tab\Slash	0		0																											103278	103277					1310											
+enwiki		revision	create	2026-11-30 19:32:00.0	ünïcode			User31	User31					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103286	0					4540											
+enwiki		revision	create	2026-11-30 21:47:00.0				User18	User18					array()	array()														A_B_C	A_B_C	2		0																											103293	103292					719											
+eswiki		revision	create	2026-11-29 02:33:00.0	fix typo			User20	User20						array()														100%_Wool	100%_Wool	0		0																											103295	103294					1081											
+enwiki		user	create	2026-12-01 02:28:00.0																																																																									
+enwiki		revision	create	2026-11-29 19:33:00.0	ünïcode			User4	User4					array(bot)	array()														List_of_Y	List_of_Y	2		0																											103306	103305					2634											
+dewiki		revision	create	2026-12-01 01:16:00.0				User10	User10					array(bot)	array()														List_of_Y	List_of_Y	1		0																											103315	103314					638											
+enwiki		revision	create	2026-11-30 17:02:00.0				User3	User3					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											103321	103320					2322											
+dewiki		revision	create	2026-11-29 16:30:00.0	fix typo			User32	User32					array()	array()														O'Brien	O'Brien	0		0																											103325	103324					-937											
+frwiki		revision	create	2026-11-29 07:46:00.0				User23	User23					array(bot)	array()														Election_2026	Election_2026	14		0																											103328	103327					3931											
+dewiki		revision	create	2026-11-30 20:15:00.0	Undid revision 123 by [[User:X]]			User16	User16					array()	array()														Tab\Slash	Tab\Slash	0		0																											103334	103333					-1739											
+enwikinews		revision	create	2026-11-30 16:30:00.0	ünïcode			User9	User9					array(bot)	array()														100%_Wool	100%_Wool	0		0																											103336	103335					2250											
+enwiki		revision	create	2026-11-30 19:23:00.0	ünïcode			User17	User17						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											103340	103339					-156											
+enwiki		revision	create	2026-11-30 02:10:00.0				User25	User25					array()	array()														Election_2026	Election_2026	0		0																											103345	0					2187											
+enwiki		revision	create	2026-11-30 12:57:00.0	Undid revision 123 by [[User:X]]			User25	User25					array()	array()														100%_Wool	100%_Wool	14		0																											103354	103353					6320											
+frwiki		revision	create	2026-11-30 22:17:00.0	fix typo			User33	User33						array()														List_of_Y	List_of_Y	0		0																											103362	103361					2850											
+enwiki		revision	create	2026-11-29 09:16:00.0	Undid revision 123 by [[User:X]]			User26	User26					array(bot)	array()														Tab\Slash	Tab\Slash	0		0																											103368	103367					5124											
+enwiki		revision	create	2026-11-30 21:00:00.0	Undid revision 123 by [[User:X]]			User6	User6					array()	array()														Python_(language)	Python_(language)	0		0																											103377	103376					2091											
+enwiki		revision	create	2026-11-29 02:37:00.0	ünïcode			User28	User28					array()	array()														A_B_C	A_B_C	14		0																											103386	103385					-491											
+enwiki		page	create	2026-11-29 03:28:00.0																											0																																														
+frwiki		revision	create	2026-11-30 17:36:00.0	Undid revision 123 by [[User:X]]			User38	User38						array()														100%_Wool	100%_Wool	0		0																											103394	103393					3078											
+itwiki		revision	create	2026-11-29 09:38:00.0	Undid revision 123 by [[User:X]]			User6	User6						array()														Election_2026	Election_2026	1		0																											103396	103395					7380											
+enwiki		user	create	2026-11-30 09:18:00.0																																																																									
+enwiki		revision	create	2026-11-29 07:08:00.0	fix typo			User20	User20					array()	array()														100%_Wool	100%_Wool	0		0																											103406	103405					-911											
+enwiki		revision	create	2026-11-30 15:36:00.0	ünïcode			User21	User21					array()	array()														100%_Wool	100%_Wool	0		0																											103415	0					-310											
+dewiki		revision	create	2026-11-30 03:52:00.0				User14	User14					array(bot)	array()														A_B_C	A_B_C	0		0																											103419	103418					-1233											
+enwiki		revision	create	2026-11-29 21:18:00.0	ünïcode			User24	User24					array()	array()														Paris	Paris	14		0																											103426	103425					3504											
+dewiki		revision	create	2026-11-30 06:33:00.0				User9	User9					array(bot)	array()														100%_Wool	100%_Wool	0		0																											103435	103434					7558											
+dewiki		revision	create	2026-12-01 00:43:00.0	Undid revision 123 by [[User:X]]			User26	User26						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103443	103442					1524											
+enwiki		revision	create	2026-11-30 11:34:00.0	ünïcode			User24	User24					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											103451	103450					3242											
+dewiki		revision	create	2026-11-30 14:48:00.0	Undid revision 123 by [[User:X]]			User11	User11					array()	array()														A_B_C	A_B_C	0		0																											103458	0					-1078											
+eswiki		revision	create	2026-11-30 15:08:00.0	Undid revision 123 by [[User:X]]			User20	User20					array()	array()														Paris	Paris	0		0																											103464	103463					-1609											
+eswiki		revision	create	2026-11-30 04:00:00.0	fix typo			User3	User3					array(bot)	array()														Paris	Paris	0		0																											103469	103468					4936											
+itwiki		revision	create	2026-11-29 23:50:00.0	fix typo			User15	User15					array()	array()														Paris	Paris	0		0																											103471	0					7034											
+enwiki		revision	create	2026-11-29 02:18:00.0				User5	User5					array()	array()														List_of_Y	List_of_Y	0		0																											103475	103474					2945											
+enwiki		revision	create	2026-12-01 02:46:00.0	fix typo			User24	User24					array()	array()														Paris	Paris	0		0																											103484	103483					-128											
+eswiki		revision	create	2026-11-30 05:48:00.0				User2	User2					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											103485	103484					5422											
+eswiki		revision	create	2026-11-30 16:08:00.0	fix typo			User31	User31						array()														O'Brien	O'Brien	0		0																											103488	103487					6130											
+itwiki		revision	create	2026-11-29 07:54:00.0				User14	User14					array()	array()														O'Brien	O'Brien	2		0																											103494	0					6450											
+enwiki		revision	create	2026-11-30 20:05:00.0	fix typo			User25	User25					array(bot)	array()														List_of_Y	List_of_Y	0		0																											103501	103500					7050											
+itwiki		revision	create	2026-12-01 02:49:00.0				User16	User16						array()														Tab\Slash	Tab\Slash	1		0																											103504	103503					2985											
+enwiki		revision	create	2026-11-29 20:20:00.0	fix typo			User4	User4						array()														Election_2026	Election_2026	2		0																											103509	103508					-86											
+frwiki		revision	create	2026-11-30 04:45:00.0				User27	User27					array()	array()														Python_(language)	Python_(language)	0		0																											103512	0					-1003											
+enwiki		revision	create	2026-11-29 03:19:00.0				User33	User33						array()														Earthquake_in_X	Earthquake_in_X	0		0																											103515	103514					1170											
+enwiki		revision	create	2026-11-30 01:38:00.0	Undid revision 123 by [[User:X]]			User1	User1						array()														100%_Wool	100%_Wool	0		0																											103517	0					6840											
+frwiki		revision	create	2026-11-30 22:27:00.0	ünïcode			User25	User25					array()	array()														Tab\Slash	Tab\Slash	0		0																											103518	103517					148											
+itwiki		revision	create	2026-12-01 00:45:00.0	Undid revision 123 by [[User:X]]			User14	User14						array()														Tab\Slash	Tab\Slash	0		0																											103527	103526					868											
+frwiki		page	create	2026-11-29 03:22:00.0																											0																																														
+eswiki		revision	create	2026-11-29 01:12:00.0	ünïcode			User9	User9						array()														A_B_C	A_B_C	0		0																											103537	0					6570											
+enwiki		revision	create	2026-11-30 06:16:00.0	Undid revision 123 by [[User:X]]			User26	User26					array()	array()														O'Brien	O'Brien	1		0																											103540	103539					1839											
+frwiki		revision	create	2026-11-30 11:35:00.0				User31	User31					array()	array()														O'Brien	O'Brien	0		0																											103543	0					3107											
+enwiki		revision	create	2026-11-30 08:26:00.0	fix typo			User22	User22						array()														100%_Wool	100%_Wool	0		0																											103550	103549					397											
+frwiki		revision	create	2026-11-30 19:21:00.0	ünïcode			User29	User29					array()	array()														Tab\Slash	Tab\Slash	0		0																											103558	0					4229											
+eswiki		page	move	2026-11-30 07:37:00.0																											0																																														
+enwiki		revision	create	2026-11-29 15:48:00.0	fix typo			User33	User33					array()	array()														Python_(language)	Python_(language)	1		0																											103565	103564					3573											
+enwiki		revision	create	2026-11-30 03:26:00.0				User29	User29						array()														Election_2026	Election_2026	14		0																											103571	103570					4650											
+enwiki		revision	create	2026-11-30 16:38:00.0	Undid revision 123 by [[User:X]]			User30	User30						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103573	103572					271											
+enwiki		revision	create	2026-12-01 02:54:00.0	fix typo			User15	User15					array()	array()														Tab\Slash	Tab\Slash	0		0																											103579	103578					4902											
+enwiki		revision	create	2026-11-30 23:54:00.0	ünïcode			User4	User4					array(bot)	array()														List_of_Y	List_of_Y	1		0																											103581	0					490											
+frwiki		revision	create	2026-11-29 09:40:00.0	ünïcode			User33	User33					array()	array()														Paris	Paris	0		0																											103585	103584					-1924											
+eswiki		user	create	2026-11-29 13:01:00.0																																																																									
+enwiki		revision	create	2026-11-30 10:22:00.0	Undid revision 123 by [[User:X]]			User32	User32					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	14		0																											103592	103591					-1011											
+frwiki		revision	create	2026-11-30 14:30:00.0	Undid revision 123 by [[User:X]]			User16	User16						array()														O'Brien	O'Brien	0		0																											103596	103595					7006											
+enwiki		revision	create	2026-11-29 11:21:00.0	Undid revision 123 by [[User:X]]			User12	User12					array()	array()														Paris	Paris	0		0																											103604	103603					2513											
+enwiki		revision	create	2026-11-30 20:48:00.0	Undid revision 123 by [[User:X]]			User27	User27					array()	array()														List_of_Y	List_of_Y	0		0																											103612	103611					6659											
+enwiki		page	create	2026-11-29 12:56:00.0																											0																																														
+enwiki		revision	create	2026-11-29 17:17:00.0	ünïcode			User0	User0					array()	array()														O'Brien	O'Brien	1		0																											103617	0					7970											
+eswiki		revision	create	2026-11-29 20:50:00.0	ünïcode			User7	User7						array()														Python_(language)	Python_(language)	0		0																											103626	103625					3235											
+itwiki		page	create	2026-11-29 20:03:00.0																											0																																														
+enwiki		revision	create	2026-11-30 12:19:00.0	ünïcode			192.0.2.7	192.0.2.7						array()														100%_Wool	100%_Wool	1		0																											103639	103638					2422											
+dewiki		revision	create	2026-11-30 04:21:00.0				User26	User26					array(bot)	array()														List_of_Y	List_of_Y	0		0																											103646	103645					7363											
+eswiki		revision	create	2026-12-01 02:21:00.0	Undid revision 123 by [[User:X]]			User31	User31						array()														Paris	Paris	0		0																											103651	103650					7253											
+dewiki		user	create	2026-12-01 02:45:00.0																																																																									
+enwiki		revision	create	2026-11-30 11:41:00.0	ünïcode			User0	User0						array()														Tab\Slash	Tab\Slash	1		0																											103669	103668					5308											
+enwiki		user	create	2026-11-30 22:13:00.0																																																																									
+frwiki		revision	create	2026-12-01 00:23:00.0	Undid revision 123 by [[User:X]]			User8	User8						array()														Python_(language)	Python_(language)	0		0																											103680	103679					801											
+dewiki		revision	create	2026-12-01 01:19:00.0	fix typo			User14	User14						array()														Python_(language)	Python_(language)	0		0																											103689	103688					-842											
+enwiki		revision	create	2026-11-29 09:08:00.0	Undid revision 123 by [[User:X]]			User4	User4						array()														Earthquake_in_X	Earthquake_in_X	14		0																											103697	103696					-238											
+frwiki		page	move	2026-11-29 22:39:00.0																											0																																														
+eswiki		revision	create	2026-11-30 11:50:00.0	fix typo			User30	User30						array()														O'Brien	O'Brien	0		0																											103707	103706					465											
+enwiki		revision	create	2026-11-30 23:51:00.0	Undid revision 123 by [[User:X]]			User34	User34						array()														List_of_Y	List_of_Y	0		0																											103709	103708					3610											
+enwiki		revision	create	2026-11-29 09:29:00.0	fix typo			User21	User21						array()														Earthquake_in_X	Earthquake_in_X	1		0																											103710	103709					547											
+itwiki		revision	create	2026-11-30 18:31:00.0				User13	User13					array()	array()														Tab\Slash	Tab\Slash	0		0																											103717	103716					4183											
+frwiki		revision	create	2026-12-01 02:18:00.0	ünïcode			User13	User13					array(bot)	array()														Tab\Slash	Tab\Slash	0		0																											103724	103723					-1278											
+enwiki		revision	create	2026-11-29 17:56:00.0	ünïcode			User32	User32						array()														O'Brien	O'Brien	0		0																											103731	103730					5496											
+enwikinews		revision	create	2026-12-01 02:38:00.0				User19	User19						array()														A_B_C	A_B_C	14		0																											103735	103734					4055											
+enwikinews		revision	create	2026-12-01 00:53:00.0	ünïcode			User31	User31						array()														Python_(language)	Python_(language)	0		0																											103740	103739					2010											
+eswiki		revision	create	2026-11-30 04:26:00.0	fix typo			User35	User35					array(bot)	array()														Election_2026	Election_2026	2		0																											103745	103744					2908											
+eswiki		revision	create	2026-11-29 08:07:00.0				User0	User0					array()	array()														List_of_Y	List_of_Y	0		0																											103752	103751					2603											
+itwiki		page	create	2026-11-30 19:47:00.0																											0																																														
+eswiki		revision	create	2026-11-29 17:44:00.0	Undid revision 123 by [[User:X]]			User0	User0						array()														Python_(language)	Python_(language)	2		0																											103768	103767					7396											
+dewiki		revision	create	2026-11-29 00:52:00.0				User30	User30					array()	array()														List_of_Y	List_of_Y	0		0																											103772	103771					2117											
+enwiki		revision	create	2026-11-30 16:55:00.0	Undid revision 123 by [[User:X]]			User23	User23					array()	array()														Election_2026	Election_2026	0		0																											103774	103773					3796											
+enwiki		revision	create	2026-11-30 23:06:00.0	ünïcode			User4	User4					array()	array()														A_B_C	A_B_C	0		0																											103775	103774					-388											
+itwiki		revision	create	2026-11-29 11:56:00.0	Undid revision 123 by [[User:X]]			User37	User37						array()														O'Brien	O'Brien	0		0																											103782	103781					6136											
+dewiki		revision	create	2026-11-30 11:21:00.0				User22	User22						array()														Election_2026	Election_2026	0		0																											103789	103788					1614											
+eswiki		user	create	2026-11-30 20:12:00.0																																																																									
+enwiki		revision	create	2026-11-30 10:57:00.0	ünïcode			User12	User12					array()	array()														O'Brien	O'Brien	1		0																											103797	103796					6028											
+enwiki		revision	create	2026-11-30 16:31:00.0	Undid revision 123 by [[User:X]]			User25	User25						array()														100%_Wool	100%_Wool	1		0																											103806	103805					2305											
+enwiki		revision	create	2026-11-29 23:15:00.0	ünïcode			User4	User4						array()														100%_Wool	100%_Wool	0		0																											103811	103810					5699											
+enwiki		revision	create	2026-11-30 06:34:00.0	fix typo			User16	User16					array()	array()														Election_2026	Election_2026	1		0																											103813	103812					6904											
+frwiki		revision	create	2026-11-29 02:54:00.0	ünïcode			User39	User39					array()	array()														Paris	Paris	14		0																											103817	0					3459											
+frwiki		revision	create	2026-11-29 04:54:00.0	Undid revision 123 by [[User:X]]			User29	User29						array()														A_B_C	A_B_C	2		0																											103821	0					6654											
+enwiki		revision	create	2026-11-29 04:54:00.0				User7	User7					array()	array()														List_of_Y	List_of_Y	2		0																											103823	103822					3303											
+enwiki		revision	create	2026-11-30 04:38:00.0				User2	User2						array()														Python_(language)	Python_(language)	2		0																											103826	103825					173											
+enwiki		user	create	2026-11-30 06:32:00.0																																																																									
+enwiki		revision	create	2026-11-29 22:05:00.0				User18	User18						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103836	103835					6247											
+enwikinews		page	move	2026-11-29 19:03:00.0																											0																																														
+frwiki		revision	create	2026-11-30 03:59:00.0	fix typo			2001:db8::1	2001:db8::1					array()	array()														O'Brien	O'Brien	0		0																											103843	103842					4509											
+enwiki		revision	create	2026-11-30 17:53:00.0	Undid revision 123 by [[User:X]]			User1	User1						array()														Python_(language)	Python_(language)	0		0																											103845	103844					7946											
+enwiki		page	move	2026-11-30 21:02:00.0																											0																																														
+enwiki		revision	create	2026-11-29 10:10:00.0				User17	User17						array()														Tab\Slash	Tab\Slash	0		0																											103849	103848					6250											
+enwiki		revision	create	2026-11-30 18:58:00.0	fix typo			User2	User2					array()	array()														100%_Wool	100%_Wool	0		0																											103854	0					4975											
+enwiki		revision	create	2026-11-29 12:53:00.0				User7	User7					array()	array()														100%_Wool	100%_Wool	14		0																											103860	103859					7254											
+eswiki		revision	create	2026-11-30 21:07:00.0	ünïcode			User30	User30						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	2		0																											103866	103865					-630											
+frwiki		revision	create	2026-11-29 21:29:00.0	fix typo			User21	User21					array()	array()														Election_2026	Election_2026	0		0																											103869	103868					-245											
+dewiki		revision	create	2026-11-30 19:48:00.0	ünïcode			User15	User15						array()														Tab\Slash	Tab\Slash	0		0																											103873	103872					-1131											
+dewiki		revision	create	2026-11-30 22:18:00.0	fix typo			User25	User25					array(bot)	array()														Election_2026	Election_2026	0		0																											103874	103873					3201											
+enwiki		revision	create	2026-11-30 16:48:00.0	ünïcode			User2	User2					array()	array()														Tab\Slash	Tab\Slash	14		0																											103876	0					5992											
+frwiki		revision	create	2026-11-30 13:11:00.0				User21	User21						array()														Earthquake_in_X	Earthquake_in_X	0		0																											103877	103876					3545											
+frwiki		revision	create	2026-11-30 05:09:00.0	ünïcode			User23	User23					array()	array()														Earthquake_in_X	Earthquake_in_X	14		0																											103880	103879					6665											
+enwikinews		revision	create	2026-11-30 13:55:00.0	Undid revision 123 by [[User:X]]			User10	User10					array()	array()														Tab\Slash	Tab\Slash	14		0																											103886	103885					2005											
+eswiki		revision	create	2026-11-29 23:56:00.0	fix typo			User21	User21					array()	array()														O'Brien	O'Brien	14		0																											103892	103891					4821											
+enwiki		revision	create	2026-11-29 05:11:00.0	ünïcode			User31	User31					array()	array()														Tab\Slash	Tab\Slash	0		0																											103896	103895					6942											
+enwiki		revision	create	2026-11-29 17:54:00.0	ünïcode			User22	User22					array()	array()														Python_(language)	Python_(language)	1		0																											103902	103901					-663											
+frwiki		revision	create	2026-11-30 08:49:00.0	ünïcode			User6	User6					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103908	103907					-222											
+frwiki		revision	create	2026-11-30 14:06:00.0	ünïcode			User21	User21					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	0		0																											103915	103914					-950											
+enwiki		revision	create	2026-11-29 07:27:00.0	ünïcode			User18	User18						array()														Tab\Slash	Tab\Slash	0		0																											103917	103916					2202											
+dewiki		revision	create	2026-11-29 09:41:00.0				User16	User16						array()														Python_(language)	Python_(language)	2		0																											103920	103919					908											
+enwiki		revision	create	2026-11-30 17:02:00.0	ünïcode			User4	User4					array()	array()														List_of_Y	List_of_Y	0		0																											103924	103923					-444											
+frwiki		revision	create	2026-11-30 01:20:00.0	Undid revision 123 by [[User:X]]			User24	User24					array()	array()														A_B_C	A_B_C	1		0																											103928	103927					7305											
+eswiki		revision	create	2026-11-30 16:50:00.0	ünïcode			User4	User4						array()														O'Brien	O'Brien	0		0																											103931	103930					4890											
+enwiki		revision	create	2026-11-30 21:04:00.0				User31	User31					array()	array()														O'Brien	O'Brien	1		0																											103939	103938					-1497											
+dewiki		revision	create	2026-11-29 09:25:00.0	ünïcode			User9	User9					array(bot)	array()														List_of_Y	List_of_Y	0		0																											103946	103945					2441											
+eswiki		revision	create	2026-11-30 05:28:00.0				User27	User27						array()														Earthquake_in_X	Earthquake_in_X	0		0																											103954	103953					-1833											
+frwiki		revision	create	2026-11-30 03:06:00.0	Undid revision 123 by [[User:X]]			User22	User22						array()														100%_Wool	100%_Wool	0		0																											103960	103959					-372											
+itwiki		revision	create	2026-11-29 09:27:00.0	ünïcode			2001:db8::1	2001:db8::1					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											103962	103961					-153											
+dewiki		revision	create	2026-11-30 11:43:00.0	Undid revision 123 by [[User:X]]			User39	User39						array()														Paris	Paris	1		0																											103968	103967					5644											
+frwiki		revision	create	2026-11-30 08:58:00.0	fix typo			User24	User24					array()	array()														Tab\Slash	Tab\Slash	0		0																											103971	103970					-561											
+eswiki		revision	create	2026-11-29 02:53:00.0				User27	User27						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											103978	103977					3249											
+frwiki		revision	create	2026-11-29 13:42:00.0	ünïcode			User23	User23						array()														Earthquake_in_X	Earthquake_in_X	0		0																											103979	103978					7742											
+enwiki		page	move	2026-11-30 08:27:00.0																											0																																														
+dewiki		revision	create	2026-11-29 04:00:00.0				User18	User18						array()														O'Brien	O'Brien	0		0																											103989	103988					-1991											
+itwiki		revision	create	2026-11-30 01:36:00.0	Undid revision 123 by [[User:X]]			User27	User27						array()														Paris	Paris	0		0																											103997	103996					-317											
+itwiki		revision	create	2026-11-29 21:51:00.0				User1	User1						array()														List_of_Y	List_of_Y	14		0																											104001	0					5595											
+frwiki		revision	create	2026-11-30 10:31:00.0	ünïcode			User29	User29						array()														Election_2026	Election_2026	0		0																											104003	0					4635											
+enwiki		revision	create	2026-11-30 21:52:00.0				User10	User10					array()	array()														List_of_Y	List_of_Y	14		0																											104006	0					2745											
+eswiki		revision	create	2026-11-29 23:34:00.0	fix typo			User26	User26					array(bot)	array()														Paris	Paris	1		0																											104012	0					-242											
+frwiki		revision	create	2026-11-29 04:16:00.0	fix typo			User28	User28					array()	array()														Paris	Paris	0		0																											104018	104017					-890											
+dewiki		user	create	2026-11-29 04:45:00.0																																																																									
+eswiki		revision	create	2026-12-01 02:48:00.0	fix typo			User7	User7					array()	array()														100%_Wool	100%_Wool	1		0																											104020	104019					4166											
+enwiki		revision	create	2026-11-30 16:09:00.0	Undid revision 123 by [[User:X]]			User18	User18					array()	array()														Python_(language)	Python_(language)	0		0																											104025	104024					1476											
+frwiki		revision	create	2026-11-29 09:46:00.0	fix typo			User15	User15						array()														O'Brien	O'Brien	0		0																											104032	104031					4090											
+frwiki		page	create	2026-11-30 16:47:00.0																											0																																														
+itwiki		revision	create	2026-11-29 02:59:00.0	Undid revision 123 by [[User:X]]			User34	User34						array()														List_of_Y	List_of_Y	1		0																											104045	104044					-198											
+enwiki		revision	create	2026-11-30 16:28:00.0	fix typo			User6	User6						array()														O'Brien	O'Brien	0		0																											104049	104048					-1435											
+eswiki		revision	create	2026-11-30 23:47:00.0	ünïcode			User9	User9					array()	array()														Paris	Paris	0		0																											104055	104054					3332											
+frwiki		revision	create	2026-12-01 02:08:00.0	ünïcode			User28	User28					array()	array()														Earthquake_in_X	Earthquake_in_X	2		0																											104063	104062					3186											
+eswiki		revision	create	2026-11-30 11:49:00.0	fix typo			User23	User23						array()														Earthquake_in_X	Earthquake_in_X	2		0																											104070	104069					6803											
+enwiki		revision	create	2026-11-29 23:36:00.0				User16	User16					array()	array()														Paris	Paris	0		0																											104077	104076					6672											
+enwiki		revision	create	2026-11-29 09:19:00.0				User26	User26						array()														List_of_Y	List_of_Y	0		0																											104081	104080					3714											
+dewiki		revision	create	2026-11-30 22:37:00.0	ünïcode			User15	User15					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104086	0					7067											
+eswiki		revision	create	2026-11-29 19:55:00.0	ünïcode			User13	User13						array()														100%_Wool	100%_Wool	0		0																											104090	104089					1769											
+enwiki		revision	create	2026-11-29 15:28:00.0	Undid revision 123 by [[User:X]]			User27	User27					array(bot)	array()														Earthquake_in_X	Earthquake_in_X	14		0																											104094	104093					4615											
+enwiki		revision	create	2026-11-29 04:01:00.0				User27	User27					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104101	104100					1627											
+enwiki		revision	create	2026-11-30 13:58:00.0				User25	User25					array(bot)	array()														List_of_Y	List_of_Y	2		0																											104108	104107					1712											
+enwikinews		revision	create	2026-11-30 13:03:00.0	fix typo			User34	User34					array()	array()														List_of_Y	List_of_Y	0		0																											104112	104111					-1044											
+enwiki		revision	create	2026-12-01 01:26:00.0	fix typo			User27	User27						array()														Python_(language)	Python_(language)	0		0																											104118	0					524											
+eswiki		revision	create	2026-11-30 04:01:00.0	fix typo			User26	User26						array()														Python_(language)	Python_(language)	0		0																											104122	104121					776											
+dewiki		revision	create	2026-11-29 20:58:00.0	fix typo			User17	User17					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104127	104126					6437											
+enwiki		revision	create	2026-11-30 05:03:00.0	ünïcode			User31	User31					array()	array()														List_of_Y	List_of_Y	14		0																											104134	104133					-280											
+eswiki		revision	create	2026-11-30 02:22:00.0				User37	User37					array()	array()														O'Brien	O'Brien	0		0																											104139	104138					7911											
+eswiki		revision	create	2026-11-29 22:34:00.0	Undid revision 123 by [[User:X]]			User38	User38						array()														A_B_C	A_B_C	0		0																											104141	0					7494											
+dewiki		revision	create	2026-11-29 19:30:00.0	ünïcode			User22	User22						array()														100%_Wool	100%_Wool	0		0																											104150	104149					7269											
+enwiki		revision	create	2026-11-30 23:39:00.0				User20	User20						array()														List_of_Y	List_of_Y	2		0																											104154	104153					1665											
+enwiki		user	create	2026-11-30 19:11:00.0																																																																									
+enwiki		revision	create	2026-11-30 20:25:00.0	ünïcode			User36	User36						array()														Tab\Slash	Tab\Slash	0		0																											104162	104161					6039											
+enwiki		page	create	2026-11-30 22:58:00.0																											0																																														
+enwiki		revision	create	2026-12-01 02:00:00.0	ünïcode			User32	User32					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104169	104168					4984											
+enwiki		revision	create	2026-11-30 02:57:00.0	Undid revision 123 by [[User:X]]			User33	User33					array()	array()														O'Brien	O'Brien	0		0																											104171	104170					7727											
+frwiki		revision	create	2026-11-29 12:29:00.0	Undid revision 123 by [[User:X]]			User21	User21						array()														Python_(language)	Python_(language)	1		0																											104174	104173					4083											
+enwiki		revision	create	2026-11-29 18:27:00.0	Undid revision 123 by [[User:X]]			User28	User28						array()														Tab\Slash	Tab\Slash	0		0																											104179	104178					2590											
+enwiki		revision	create	2026-11-30 09:45:00.0				User36	User36						array()														Paris	Paris	0		0																											104184	104183					1531											
+enwiki		revision	create	2026-11-29 05:35:00.0	fix typo			User0	User0						array()														Tab\Slash	Tab\Slash	2		0																											104185	104184					6053											
+dewiki		revision	create	2026-11-30 11:05:00.0	Undid revision 123 by [[User:X]]			User10	User10					array()	array()														Election_2026	Election_2026	0		0																											104186	104185					6918											
+enwiki		page	move	2026-11-30 22:06:00.0																											0																																														
+eswiki		revision	create	2026-11-30 04:36:00.0	Undid revision 123 by [[User:X]]			User27	User27						array()														A_B_C	A_B_C	0		0																											104198	104197					4918											
+enwiki		revision	create	2026-11-29 17:02:00.0				User23	User23						array()														Election_2026	Election_2026	2		0																											104202	104201					6176											
+enwiki		revision	create	2026-11-30 03:11:00.0				User2	User2					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104211	104210					-580											
+frwiki		revision	create	2026-12-01 01:43:00.0	Undid revision 123 by [[User:X]]			User16	User16					array()	array()														100%_Wool	100%_Wool	0		0																											104215	104214					4071											
+enwiki		revision	create	2026-11-30 03:48:00.0	ünïcode			User19	User19					array(bot)	array()														Python_(language)	Python_(language)	0		0																											104216	104215					2088											
+frwiki		revision	create	2026-12-01 01:39:00.0	ünïcode			User6	User6						array()														List_of_Y	List_of_Y	0		0																											104222	104221					7619											
+frwiki		page	create	2026-11-29 23:13:00.0																											0																																														
+enwiki		revision	create	2026-12-01 02:39:00.0				User27	User27						array()														O'Brien	O'Brien	0		0																											104240	104239					2113											
+frwiki		revision	create	2026-11-30 15:54:00.0	Undid revision 123 by [[User:X]]			User22	User22						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	1		0																											104248	104247					1788											
+dewiki		revision	create	2026-11-30 05:27:00.0	fix typo			User6	User6					array()	array()														Election_2026	Election_2026	0		0																											104251	104250					-1061											
+enwiki		page	move	2026-12-01 00:08:00.0																											0																																														
+enwikinews		revision	create	2026-11-30 04:33:00.0	ünïcode			User5	User5					array()	array()														A_B_C	A_B_C	0		0																											104267	104266					4910											
+frwiki		revision	create	2026-12-01 01:56:00.0				User25	User25						array()														Election_2026	Election_2026	0		0																											104271	104270					5884											
+eswiki		revision	create	2026-12-01 02:41:00.0	fix typo			User32	User32						array()														100%_Wool	100%_Wool	0		0																											104272	104271					1843											
+dewiki		page	create	2026-11-30 21:41:00.0																											0																																														
+enwiki		revision	create	2026-11-29 23:57:00.0	ünïcode			User32	User32						array()														Python_(language)	Python_(language)	0		0																											104279	104278					3755											
+enwiki		revision	create	2026-11-30 03:58:00.0	Undid revision 123 by [[User:X]]			User13	User13					array()	array()														List_of_Y	List_of_Y	0		0																											104288	104287					-865											
+dewiki		revision	create	2026-11-29 23:40:00.0	Undid revision 123 by [[User:X]]			User8	User8					array()	array()														100%_Wool	100%_Wool	0		0																											104297	104296					3633											
+enwiki		revision	create	2026-11-29 13:55:00.0	fix typo			User12	User12					array()	array()														100%_Wool	100%_Wool	0		0																											104302	104301					-178											
+eswiki		revision	create	2026-11-29 16:15:00.0				User17	User17					array()	array()														O'Brien	O'Brien	14		0																											104310	104309					3665											
+dewiki		revision	create	2026-11-30 13:33:00.0				User2	User2					array()	array()														Paris	Paris	0		0																											104311	104310					5409											
+eswiki		revision	create	2026-11-30 13:17:00.0	Undid revision 123 by [[User:X]]			User27	User27					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104317	104316					6727											
+enwiki		revision	create	2026-11-30 14:37:00.0	ünïcode			User5	User5						array()														100%_Wool	100%_Wool	0		0																											104322	104321					6270											
+enwiki		revision	create	2026-11-30 12:40:00.0				User27	User27						array()														A_B_C	A_B_C	0		0																											104326	104325					-1135											
+enwiki		user	create	2026-11-30 21:24:00.0																																																																									
+frwiki		revision	create	2026-11-30 11:13:00.0	ünïcode			2001:db8::1	2001:db8::1					array(bot)	array()														Election_2026	Election_2026	0		0																											104334	104333					1091											
+eswiki		revision	create	2026-11-29 13:38:00.0	fix typo			User29	User29						array()														Paris	Paris	0		0																											104338	104337					928											
+dewiki		revision	create	2026-11-30 08:25:00.0	fix typo			User21	User21					array()	array()														Python_(language)	Python_(language)	1		0																											104340	104339					1645											
+frwiki		revision	create	2026-11-29 15:07:00.0	ünïcode			User5	User5					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	14		0																											104348	104347					4268											
+dewiki		revision	create	2026-11-30 20:08:00.0	Undid revision 123 by [[User:X]]			User27	User27						array()														A_B_C	A_B_C	2		0																											104352	104351					6903											
+enwiki		revision	create	2026-11-30 12:36:00.0	ünïcode			User36	User36						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104360	0					6423											
+eswiki		revision	create	2026-11-29 07:00:00.0	Undid revision 123 by [[User:X]]			User25	User25					array()	array()														A_B_C	A_B_C	1		0																											104367	104366					1982											
+itwiki		revision	create	2026-11-30 14:00:00.0				User20	User20						array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104368	104367					2289											
+eswiki		revision	create	2026-11-29 21:35:00.0	ünïcode			User5	User5					array()	array()														100%_Wool	100%_Wool	0		0																											104374	104373					6445											
+enwiki		user	create	2026-11-29 12:05:00.0																																																																									
+enwiki		revision	create	2026-11-30 08:59:00.0	Undid revision 123 by [[User:X]]			User2	User2						array()														100%_Wool	100%_Wool	14		0																											104382	104381					6532											
+enwiki		revision	create	2026-11-29 00:24:00.0	fix typo			User4	User4					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											104385	104384					7673											
+dewiki		user	create	2026-11-30 21:04:00.0																																																																									
+dewiki		revision	create	2026-11-29 18:49:00.0	ünïcode			User14	User14					array(bot)	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104394	0					2802											
+itwiki		revision	create	2026-11-29 21:04:00.0				User2	User2						array()														List_of_Y	List_of_Y	2		0																											104402	104401					1047											
+eswiki		user	create	2026-11-29 09:36:00.0																																																																									
+enwiki		revision	create	2026-11-30 10:13:00.0				User13	User13						array()														Earthquake_in_X	Earthquake_in_X	0		0																											104410	104409					1089											
+enwiki		revision	create	2026-11-29 03:54:00.0				User27	User27						array()														100%_Wool	100%_Wool	0		0																											104415	104414					6324											
+eswiki		revision	create	2026-11-30 04:38:00.0				User19	User19					array()	array()														O'Brien	O'Brien	0		0																											104424	104423					-1925											
+enwiki		user	create	2026-12-01 02:13:00.0																																																																									
+enwiki		revision	create	2026-12-01 02:47:00.0				User8	User8					array()	array()														Tab\Slash	Tab\Slash	0		0																											104435	104434					6342											
+enwiki		user	create	2026-11-29 08:22:00.0																																																																									
+frwiki		revision	create	2026-11-29 12:06:00.0				User17	User17						array()														Paris	Paris	0		0																											104442	104441					5031											
+enwiki		revision	create	2026-11-29 07:16:00.0	Undid revision 123 by [[User:X]]			User23	User23					array(bot)	array()														List_of_Y	List_of_Y	0		0																											104445	0					3587											
+eswiki		user	create	2026-11-30 18:15:00.0																																																																									
+enwiki		revision	create	2026-11-30 19:45:00.0				User23	User23					array()	array()														A_B_C	A_B_C	0		0																											104457	104456					6625											
+enwiki		revision	create	2026-12-01 02:02:00.0	Undid revision 123 by [[User:X]]			User8	User8					array()	array()														Tab\Slash	Tab\Slash	14		0																											104462	104461					1016											
+enwiki		revision	create	2026-11-29 02:17:00.0	Undid revision 123 by [[User:X]]			User32	User32						array()														100%_Wool	100%_Wool	0		0																											104468	104467					6849											
+enwiki		user	create	2026-11-30 19:54:00.0																																																																									
+eswiki		revision	create	2026-11-30 11:34:00.0	fix typo			User4	User4						array()														Earthquake_in_X	Earthquake_in_X	0		0																											104484	104483					4470											
+eswiki		page	move	2026-11-29 13:43:00.0																											0																																														
+enwiki		revision	create	2026-11-29 10:39:00.0	ünïcode			User30	User30						array()														Tab\Slash	Tab\Slash	0		0																											104492	104491					1560											
+enwiki		revision	create	2026-11-29 11:29:00.0	ünïcode			User32	User32						array()														Tab\Slash	Tab\Slash	0		0																											104495	0					6216											
+enwiki		revision	create	2026-11-30 02:05:00.0	fix typo			User11	User11					array()	array()														Python_(language)	Python_(language)	0		0																											104498	104497					-26											
+enwiki		revision	create	2026-12-01 00:52:00.0	ünïcode			User5	User5					array()	array()														Election_2026	Election_2026	0		0																											104502	104501					3264											
+frwiki		revision	create	2026-12-01 01:35:00.0	fix typo			192.0.2.7	192.0.2.7					array()	array()														List_of_Y	List_of_Y	0		0																											104511	104510					6114											
+enwiki		revision	create	2026-11-30 05:00:00.0				User17	User17					array()	array()														100%_Wool	100%_Wool	0		0																											104516	104515					62											
+enwiki		revision	create	2026-11-30 19:41:00.0				User2	User2						array()														Election_2026	Election_2026	0		0																											104517	0					7024											
+enwiki		revision	create	2026-11-29 11:48:00.0	Undid revision 123 by [[User:X]]			User28	User28						array()														Paris	Paris	1		0																											104521	104520					-23											
+enwiki		revision	create	2026-11-30 04:26:00.0	ünïcode			User24	User24						array()														Election_2026	Election_2026	1		0																											104525	0					1635											
+itwiki		revision	create	2026-11-29 16:46:00.0	fix typo			User38	User38						array()														Earthquake_in_X	Earthquake_in_X	14		0																											104526	104525					1352											
+eswiki		revision	create	2026-11-30 07:10:00.0				User19	User19					array()	array()														List_of_Y	List_of_Y	0		0																											104531	104530					3351											
+enwiki		revision	create	2026-12-01 01:03:00.0	fix typo			User30	User30						array()														List_of_Y	List_of_Y	0		0																											104540	104539					3569											
+enwiki		revision	create	2026-11-30 02:14:00.0				User35	User35						array()														A_B_C	A_B_C	0		0																											104545	104544					7248											
+enwiki		revision	create	2026-12-01 02:00:00.0	Undid revision 123 by [[User:X]]			User3	User3					array()	array()														Python_(language)	Python_(language)	0		0																											104554	104553					821											
+enwiki		revision	create	2026-11-30 11:51:00.0	Undid revision 123 by [[User:X]]			User23	User23					array()	array()														Tab\Slash	Tab\Slash	0		0																											104557	104556					6726											
+frwiki		revision	create	2026-11-29 10:35:00.0	fix typo			User19	User19						array()														A_B_C	A_B_C	1		0																											104559	0					4436											
+enwiki		revision	create	2026-11-29 01:44:00.0	ünïcode			192.0.2.7	192.0.2.7						array()														Tab\Slash	Tab\Slash	0		0																											104567	0					1497											
+frwiki		revision	create	2026-11-29 04:37:00.0	ünïcode			User3	User3						array()														O'Brien	O'Brien	2		0																											104568	104567					1141											
+enwiki		revision	create	2026-11-29 10:47:00.0	fix typo			User18	User18					array(bot)	array()														List_of_Y	List_of_Y	0		0																											104571	104570					-282											
+enwiki		revision	create	2026-11-29 07:57:00.0	ünïcode			User38	User38					array()	array()														Tab\Slash	Tab\Slash	0		0																											104574	104573					3456											
+dewiki		revision	create	2026-11-29 07:39:00.0	fix typo			User9	User9						array()														Election_2026	Election_2026	0		0																											104582	104581					-828											
+frwiki		revision	create	2026-11-29 17:07:00.0				User27	User27					array()	array()														Tab\Slash	Tab\Slash	0		0																											104588	104587					2583											
+enwiki		revision	create	2026-11-30 07:52:00.0	Undid revision 123 by [[User:X]]			User22	User22					array()	array()														Tab\Slash	Tab\Slash	0		0																											104592	0					-1372											
+enwiki		page	move	2026-11-29 16:05:00.0																											0																																														
+frwiki		revision	create	2026-11-29 01:11:00.0	ünïcode			User31	User31					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											104600	104599					2322											
+frwiki		revision	create	2026-11-29 17:34:00.0	ünïcode			User18	User18						array()														Earthquake_in_X	Earthquake_in_X	2		0																											104603	104602					2911											
+dewiki		revision	create	2026-11-29 16:22:00.0	fix typo			User6	User6						array()														Paris	Paris	0		0																											104612	104611					4255											
+itwiki		revision	create	2026-11-29 13:33:00.0	fix typo			User30	User30						array()														Earthquake_in_X	Earthquake_in_X	0		0																											104616	104615					6630											
+enwiki		revision	create	2026-11-30 08:12:00.0				User7	User7					array()	array()														Ünïcode_Tïtle	Ünïcode_Tïtle	0		0																											104621	104620					777											
+eswiki		revision	create	2026-11-29 10:50:00.0	Undid revision 123 by [[User:X]]			User28	User28						array()														List_of_Y	List_of_Y	0		0																											104624	104623					-1701											
+frwiki		revision	create	2026-12-01 01:15:00.0	ünïcode			User6	User6					array()	array()														A_B_C	A_B_C	0		0																											104627	0					7418											
+enwiki		page	move	2026-11-30 07:13:00.0																											0																																														
+eswiki		user	create	2026-11-30 09:38:00.0																																																																									
+dewiki		revision	create	2026-11-29 16:58:00.0	fix typo			User35	User35					array()	array()														List_of_Y	List_of_Y	0		0																											104639	104638					-1511											
+frwiki		revision	create	2026-11-30 13:16:00.0	ünïcode			User7	User7					array()	array()														Earthquake_in_X	Earthquake_in_X	14		0																											104641	0					-1861											
+enwiki		page	create	2026-11-30 13:05:00.0																											0																																														
+itwiki		revision	create	2026-11-30 22:16:00.0	Undid revision 123 by [[User:X]]			User5	User5						array()														100%_Wool	100%_Wool	0		0																											104653	104652					-1404											
+enwiki		revision	create	2026-11-29 13:15:00.0	ünïcode			User11	User11						array()														Paris	Paris	0		0																											104661	104660					4842											
+dewiki		revision	create	2026-12-01 01:43:00.0	Undid revision 123 by [[User:X]]			User31	User31						array()														O'Brien	O'Brien	14		0																											104662	0					-1025											
+frwiki		user	create	2026-11-30 14:50:00.0																																																																									
+enwikinews		revision	create	2026-11-29 16:04:00.0				User22	User22						array()														Python_(language)	Python_(language)	0		0																											104670	104669					-831											
+enwiki		user	create	2026-12-01 00:52:00.0																																																																									
+enwiki		revision	create	2026-11-29 10:44:00.0	fix typo			User19	User19					array()	array()														100%_Wool	100%_Wool	0		0																											104682	104681					3916											
+enwiki		revision	create	2026-11-29 22:45:00.0	fix typo			User9	User9					array()	array()														100%_Wool	100%_Wool	0		0																											104691	104690					4840											
+enwiki		revision	create	2026-11-29 15:17:00.0				User20	User20						array()														Earthquake_in_X	Earthquake_in_X	0		0																											104699	104698					1479											
+enwiki		revision	create	2026-11-30 12:34:00.0	Undid revision 123 by [[User:X]]			User10	User10						array()														A_B_C	A_B_C	0		0																											104704	0					1406											
+eswiki		user	create	2026-11-29 06:05:00.0																																																																									
+enwiki		revision	create	2026-11-30 14:20:00.0	Undid revision 123 by [[User:X]]			User23	User23					array()	array()														A_B_C	A_B_C	0		0																											104719	104718					1255											
+enwiki		revision	create	2026-11-29 14:15:00.0	ünïcode			User2	User2						array()														Paris	Paris	14		0																											104727	104726					5630											
+frwiki		revision	create	2026-12-01 00:13:00.0	fix typo			User15	User15						array()														List_of_Y	List_of_Y	0		0																											104729	104728					935											
+frwiki		revision	create	2026-11-30 05:51:00.0	fix typo			User32	User32					array()	array()														Paris	Paris	2		0																											104735	104734					5524											
+enwiki		revision	create	2026-11-30 09:28:00.0	Undid revision 123 by [[User:X]]			User32	User32						array()														O'Brien	O'Brien	2		0																											104739	104738					4194											
+enwiki		revision	create	2026-11-29 12:29:00.0	Undid revision 123 by [[User:X]]			User0	User0						array()														100%_Wool	100%_Wool	0		0																											104748	0					320											
+enwiki		page	move	2026-11-30 19:04:00.0																											0																																														
+enwiki		revision	create	2026-11-30 12:45:00.0				User28	User28						array()														Earthquake_in_X	Earthquake_in_X	14		0																											104757	104756					2246											
+frwiki		revision	create	2026-11-30 22:59:00.0	Undid revision 123 by [[User:X]]			User9	User9					array()	array()														Python_(language)	Python_(language)	0		0																											104760	0					6219											
+enwiki		revision	create	2026-11-30 03:48:00.0	ünïcode			User3	User3					array()	array()														Paris	Paris	0		0																											104767	104766					-1600											
+frwiki		revision	create	2026-11-30 21:29:00.0				User11	User11					array()	array()														100%_Wool	100%_Wool	14		0																											104772	104771					2100											
+enwiki		revision	create	2026-11-30 06:19:00.0	Undid revision 123 by [[User:X]]			User6	User6					array()	array()														List_of_Y	List_of_Y	14		0																											104776	104775					-927											
+frwiki		revision	create	2026-11-30 07:54:00.0				User10	User10						array()														A_B_C	A_B_C	0		0																											104778	104777					-523											
+enwiki		user	create	2026-11-30 06:53:00.0																																																																									
+frwiki		revision	create	2026-11-29 17:47:00.0	ünïcode			User19	User19					array()	array()														Earthquake_in_X	Earthquake_in_X	0		0																											104789	104788					-705											
+enwiki		revision	create	2026-11-30 05:45:00.0	Undid revision 123 by [[User:X]]			User31	User31					array()	array()														List_of_Y	List_of_Y	0		0																											104791	104790					7525											
+enwiki		revision	create	2026-11-30 17:08:00.0				User35	User35					array()	array()														Tab\Slash	Tab\Slash	0		0																											104797	104796					3424											
+enwiki		revision	create	2026-11-29 20:22:00.0	ünïcode			User32	User32					array()	array()														Election_2026	Election_2026	0		0																											104803	104802					-1768											
+dewiki		revision	create	2026-11-29 03:37:00.0				User21	User21					array()	array()														Paris	Paris	0		0																											104807	104806					7915											
+dewiki		revision	create	2026-11-29 03:15:00.0	Undid revision 123 by [[User:X]]			User27	User27						array()														Paris	Paris	0		0																											104809	104808					4731											
+eswiki		page	create	2026-11-30 23:46:00.0																											0																																														
+frwiki		page	move	2026-11-29 22:15:00.0																											0																																														
+enwiki		revision	create	2026-11-30 13:18:00.0	ünïcode			User18	User18					array()	array()														Python_(language)	Python_(language)	1		0																											104828	104827					7926											

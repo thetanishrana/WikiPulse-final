@@ -1,0 +1,64 @@
+{
+  "alert_windows": 2273,
+  "alerts_with_topic_id": 2239,
+  "headline": "Of 3 topics alerted in 2+ languages, en alerted first alone on 3; 0 were ties within one window.",
+  "leader_follower_pairs": [
+    {
+      "follower": "de",
+      "leader": "en",
+      "median_lag_min": 745.0,
+      "topics": 2
+    },
+    {
+      "follower": "es",
+      "leader": "en",
+      "median_lag_min": 12.5,
+      "topics": 2
+    },
+    {
+      "follower": "fr",
+      "leader": "en",
+      "median_lag_min": 22.5,
+      "topics": 2
+    }
+  ],
+  "max_gap_hours": 24.0,
+  "per_language": [
+    {
+      "alerted_first_alone": 3,
+      "alerted_first_tied": 0,
+      "followed": 0,
+      "lang": "en",
+      "median_minutes_behind_leader": null,
+      "topics": 3
+    },
+    {
+      "alerted_first_alone": 0,
+      "alerted_first_tied": 0,
+      "followed": 2,
+      "lang": "de",
+      "median_minutes_behind_leader": 745.0,
+      "topics": 2
+    },
+    {
+      "alerted_first_alone": 0,
+      "alerted_first_tied": 0,
+      "followed": 2,
+      "lang": "es",
+      "median_minutes_behind_leader": 12.5,
+      "topics": 2
+    },
+    {
+      "alerted_first_alone": 0,
+      "alerted_first_tied": 0,
+      "followed": 2,
+      "lang": "fr",
+      "median_minutes_behind_leader": 22.5,
+      "topics": 2
+    }
+  ],
+  "takeaway": "Across 3 topics alerted in 2+ languages, en alerted first alone most often (3); 0 were ties within one window. The most common order was en then de (2 topics, median lag 745.0 min). 2239 of 2273 alert windows carry a Wikidata ID, and topics without one cannot be linked across languages. Who leads also depends on how much each wiki is edited and on the default baseline.",
+  "ties": 0,
+  "topics_alerted_in_2plus_languages": 3,
+  "topics_counted": 3
+}

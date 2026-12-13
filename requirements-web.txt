@@ -1,0 +1,5 @@
+pyyaml==6.0.4
+pymongo==4.20.2
+pandas==2.3.3
+fastapi==0.165.2
+uvicorn==0.55.0

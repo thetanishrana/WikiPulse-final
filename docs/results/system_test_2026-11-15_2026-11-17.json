@@ -1,0 +1,16 @@
+{
+  "run_id": "systest",
+  "days": [
+    "2026-11-15",
+    "2026-11-17"
+  ],
+  "events_replayed": 535728,
+  "ignore_revert_edits": true,
+  "replay_windows": 420,
+  "job_windows": 420,
+  "identical": true,
+  "only_in_replay": [],
+  "only_in_job": [],
+  "only_in_replay_count": 0,
+  "only_in_job_count": 0
+}

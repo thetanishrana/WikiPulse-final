@@ -1,0 +1,97 @@
+{
+  "alerted_articles": 3,
+  "categories": [
+    {
+      "alerted": 1,
+      "alerted_share": 0.0125,
+      "articles": 80,
+      "category": "Law and crime",
+      "delay_median_min": 10.07,
+      "delay_n": 1
+    },
+    {
+      "alerted": 2,
+      "alerted_share": 0.0161,
+      "articles": 124,
+      "category": "Armed conflicts and attacks",
+      "delay_median_min": 12.25,
+      "delay_n": 2
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 13,
+      "category": "Arts and culture",
+      "delay_median_min": null,
+      "delay_n": 0
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 10,
+      "category": "Business and economy",
+      "delay_median_min": null,
+      "delay_n": 0
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 40,
+      "category": "Disasters and accidents",
+      "delay_median_min": null,
+      "delay_n": 0
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 9,
+      "category": "Health and environment",
+      "delay_median_min": null,
+      "delay_n": 0
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 26,
+      "category": "International relations",
+      "delay_median_min": null,
+      "delay_n": 0
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 71,
+      "category": "Politics and elections",
+      "delay_median_min": null,
+      "delay_n": 0
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 17,
+      "category": "Science and technology",
+      "delay_median_min": null,
+      "delay_n": 0
+    },
+    {
+      "alerted": 0,
+      "alerted_share": 0.0,
+      "articles": 51,
+      "category": "Sports",
+      "delay_median_min": null,
+      "delay_n": 0
+    }
+  ],
+  "days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "headline": "3 of 441 portal articles were alerted; the fastest category was Law and crime (median 10.07 min, n=1).",
+  "portal_articles": 441,
+  "takeaway": "3 of 441 portal articles got an alert on their portal day or the next. Law and crime alerted fastest (median 10.07 min, n=1) and Armed conflicts and attacks slowest (median 12.25 min, n=2). Some categories rest on fewer than 5 delays, so read the ordering as anecdotal.",
+  "titles_resolved": true
+}

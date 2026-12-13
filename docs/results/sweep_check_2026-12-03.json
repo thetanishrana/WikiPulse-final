@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-03",
+  "settings": {
+    "window_minutes": 15,
+    "slide_minutes": 5,
+    "min_unique_users": 3,
+    "min_score": 4.0,
+    "min_std": 1.0
+  },
+  "baselines": "none",
+  "sweep_alerts": 419,
+  "spark_alerts": 419,
+  "identical": true,
+  "only_sweep": [],
+  "only_spark": [],
+  "stored": {
+    "alerts": 419,
+    "same_windows": 419,
+    "identical": true,
+    "only_stored": [],
+    "only_sweep": [],
+    "n_only_stored": 0,
+    "n_only_sweep": 0
+  }
+}
