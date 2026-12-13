@@ -7,6 +7,15 @@ Wikipedia edits flow through Kafka into a Spark Structured Streaming job that co
 topic in sliding windows, scores spikes against baselines, and writes alerts to MongoDB for a
 Streamlit dashboard. History is replayed through the same job to measure how well it works.
 
+## Team
+
+| Name | Worked on |
+|---|---|
+| Tanish Rana | Team lead; live pipeline, evaluation and backtest metrics |
+| Het Somaiya | History dumps to Parquet; MapReduce vs Spark benchmark |
+| Neha G. | Insights, labeling and the report |
+| Gavin Zhao | Threshold tuning sweep, demo and runbook |
+
 Read first: [`docs/PLAN.md`](docs/PLAN.md) (scope and phases), [`docs/CONTRACTS.md`](docs/CONTRACTS.md)
 (data formats every component must follow), [`docs/TASKS.md`](docs/TASKS.md) (who builds what).
 
