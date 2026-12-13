@@ -11,7 +11,7 @@ Streamlit dashboard. History is replayed through the same job to measure how wel
 
 | Name | Worked on |
 |---|---|
-| Tanish Rana | Team lead; live pipeline, evaluation and backtest metrics |
+| Tanish Rana | Live pipeline, evaluation and backtest metrics |
 | Het Somaiya | History dumps to Parquet; MapReduce vs Spark benchmark |
 | Neha G. | Insights, labeling and the report |
 | Gavin Zhao | Threshold tuning sweep, demo and runbook |
